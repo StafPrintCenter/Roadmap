@@ -18,16 +18,60 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { name: "robots", content: "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" },
       { title: PAGE_TITLE },
       { name: "description", content: PAGE_DESC },
-      { name: "author", content: SITE.name },
+      { name: "author", content: `${SITE.manager}` },
+
+      /* Open Graph / Facebook / WhatsApp */
+      { property: "og:title", content: PAGE_TITLE },
+      { property: "og:description", content: PAGE_DESC },
       { property: "og:type", content: "website" },
+      { property: "og:site_name", content: `${SITE.tool} - ${SITE.name}` },
+      { property: "og:image", content: `${logo.meta}` },
+      { property: "og:image:width", content: "1200" },
+      { property: "og:image:height", content: "630" },
+      { property: "og:image:alt", content: `${SITE.tool} - ${SITE.name}` },
+      { property: "og:url", content: `${SITE_LINK.roadmapUrl}` },
+      { property: "og:locale", content: "fr_BJ" },
+
+      /* Twitter / X */
       { name: "twitter:card", content: "summary_large_image" },
+      { name: "twitter:image", content: `${logo.meta}` },
+      { name: "twitter:title", content: PAGE_TITLE },
+      { name: "twitter:description", content: PAGE_DESC },
+      { name: "twitter:site", content: "@StafPrintCenter" },
+
+      /* Google Verification */
+      { name: "google-site-verification", content: "OdKxHpVkBSxk0mj4vD4OTmZPdVi5pWzyCu4QPIMHy9A" },
     ],
     links: [
-      { rel: "stylesheet", href: appCss },
-      { rel: "icon", href: "/favicon.ico", type: "image/x-icon" },
+      { rel: "canonical", href: `${SITE_LINK.roadmapUrl}` },
+      { rel: "stylesheet", href: appCss, },
       { rel: "preconnect", href: "https://fonts.googleapis.com" },
       { rel: "preconnect", href: "https://fonts.gstatic.com", crossOrigin: "anonymous" },
       { rel: "stylesheet", href: "https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" },
+      { rel: "icon", href: "/favicon.ico", type: "image/x-icon" },
+      { rel: "sitemap", type: "application/xml", href: "/sitemap.xml" },
+    ],
+    scripts: [
+      /* Schéma WebApplication pour l'outil de roadmap */
+      {
+        type: "application/ld+json",
+        children: JSON.stringify({
+          "@context": "https://schema.org",
+          "@type": "WebApplication",
+          "@id": `${SITE_LINK.roadmapUrl}/#webapp`,
+          url: SITE_LINK.roadmapUrl,
+          name: `${SITE.tool}`,
+          applicationCategory: "BusinessApplication",
+          operatingSystem: "All",
+          description: PAGE_DESC,
+          inLanguage: "fr-BJ",
+          publisher: {
+            "@type": "Organization",
+            name: SITE.name,
+            logo: { "@type": "ImageObject", url: `${logo.meta}` }
+          }
+        }),
+      }
     ],
   }),
   shellComponent: RootShell,
@@ -55,11 +99,9 @@ function RootComponent() {
 
   return (
     <QueryClientProvider client={queryClient}>
-      <ThemeProvider>
-        {/* Required: nested routes render here. Removing <Outlet /> breaks all child routes. */}
-        <Outlet />
-        <Toaster />
-      </ThemeProvider>
+      {/* Required: nested routes render here. Removing <Outlet /> breaks all child routes. */}
+      <Outlet />
+      <Toaster position="top-center" richColors />
     </QueryClientProvider>
   );
 }
