@@ -5,20 +5,16 @@ import { services } from "@/data/featuresData";
 import { cn } from "@/lib/utils";
 import { SITE } from "@/data/site";
 
+const PAGE_TITLE = `État des services - ${SITE.tool} | ${SITE.name}`;
+const PAGE_DESC = `Disponibilité et temps de réponse de chaque plateforme de l'écosystème ${SITE.name} : site, docs, IA, arcade, espaces apprenant, formateur et client.`;
+
 export const Route = createFileRoute("/status")({
   head: () => ({
     meta: [
-      { title: "État des services - SPC Roadmap" },
-      {
-        name: "description",
-        content:
-          `Disponibilité et temps de réponse de chaque plateforme de l'écosystème ${SITE.name} : site, docs, IA, arcade, espaces apprenant, formateur et client.`,
-      },
-      { property: "og:title", content: "État des services - SPC Roadmap" },
-      {
-        property: "og:description",
-        content: `Uptime en temps réel de tous les sous-domaines ${SITE.name}.`,
-      },
+      { title: PAGE_TITLE },
+      { name: "description", content: PAGE_DESC },
+      { property: "og:title", content: PAGE_TITLE },
+      { property: "og:description", content: PAGE_DESC },
     ],
   }),
   component: StatusPage,
