@@ -8,7 +8,7 @@ import logo from "@/assets/logos.json";
 import { NotFoundComponent, ErrorComponent } from "@/components/errors";
 import { ThemeProvider } from "@/hooks/useTheme";
 
-const PAGE_TITLE = `SPC Roadmap | ${SITE.name}`;
+const PAGE_TITLE = `${SITE.tool} - Suivi public des développements | ${SITE.name}`;
 const PAGE_DESC = `Suivi public des développements, jalons et versions de l'écosystème ${SITE.name}.`;
 
 export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()({
