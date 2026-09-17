@@ -10,6 +10,9 @@ import { useSubmissions } from "@/hooks/useSubmissions";
 import { cn } from "@/lib/utils";
 import { SITE } from "@/data/site";
 
+const PAGE_TITLE = `Priorités & analyses du backlog - ${SITE.tool} | ${SITE.name}`;
+const PAGE_DESC = `Tableau de bord du backlog STAF PRINT : progression moyenne, répartition par plateforme et catégorie, classement des priorités votées par la communauté.`;
+
 export const Route = createFileRoute("/features/")({
   head: () => ({
     meta: [
