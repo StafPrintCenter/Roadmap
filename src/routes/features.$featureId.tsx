@@ -30,16 +30,16 @@ export const Route = createFileRoute("/features/$featureId")({
     if (!f) {
       return {
         meta: [
-          { title: "Fonctionnalité indisponible — SPC Roadmap" },
+          { title: "Fonctionnalité indisponible - SPC Roadmap" },
           { name: "robots", content: "noindex" },
         ],
       };
     }
     return {
       meta: [
-        { title: `${f.title} — SPC Roadmap` },
+        { title: `${f.title} - SPC Roadmap` },
         { name: "description", content: f.description.slice(0, 155) },
-        { property: "og:title", content: `${f.title} — SPC Roadmap` },
+        { property: "og:title", content: `${f.title} - SPC Roadmap` },
         { property: "og:description", content: f.description.slice(0, 155) },
       ],
     };
