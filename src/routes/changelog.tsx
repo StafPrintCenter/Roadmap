@@ -8,13 +8,13 @@ import { changelog } from "@/data/featuresData";
 export const Route = createFileRoute("/changelog")({
   head: () => ({
     meta: [
-      { title: "Notes de version — SPC Roadmap" },
+      { title: "Notes de version - SPC Roadmap" },
       {
         name: "description",
         content:
           "Historique complet des versions de l'écosystème STAF PRINT CENTER : nouveautés, améliorations et correctifs par release.",
       },
-      { property: "og:title", content: "Notes de version — SPC Roadmap" },
+      { property: "og:title", content: "Notes de version - SPC Roadmap" },
       {
         property: "og:description",
         content: "Toutes les nouveautés, améliorations et correctifs déployés chez STAF PRINT.",
