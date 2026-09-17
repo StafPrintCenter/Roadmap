@@ -1,3 +1,5 @@
+import { SITE } from "@/data/site";
+
 export type Subdomain =
   | "stafprint.com"
   | "docs.stafprint.com"
@@ -402,7 +404,7 @@ export const changelog: ChangelogEntry[] = [
     date: "2025-07-15",
     title: "Lancement de la plateforme",
     items: [
-      { type: "new", text: "Mise en ligne du site vitrine STAF PRINT CENTER." },
+      { type: "new", text: `Mise en ligne du site vitrine ${SITE.name}.` },
       { type: "new", text: "Catalogue des services d'impression et de formation." },
     ],
   },
