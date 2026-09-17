@@ -11,20 +11,16 @@ import {
 import { useSubmissions } from "@/hooks/useSubmissions";
 import { SITE } from "@/data/site";
 
+const PAGE_TITLE = `Proposer une idée ou signaler un bug - ${SITE.tool} | ${SITE.name}`;
+const PAGE_DESC = `Soumettez une idée de fonctionnalité ou un bug pour l'écosystème ${SITE.name} : votre proposition rejoint le backlog en statut Sous Étude.`;
+
 export const Route = createFileRoute("/submit")({
   head: () => ({
     meta: [
-      { title: "Proposer une idée ou signaler un bug - SPC Roadmap" },
-      {
-        name: "description",
-        content:
-          `Soumettez une idée de fonctionnalité ou un bug pour l'écosystème ${SITE.name} : votre proposition rejoint le backlog en statut Sous Étude.`,
-      },
-      { property: "og:title", content: "Proposer une idée - SPC Roadmap" },
-      {
-        property: "og:description",
-        content: `Votre retour alimente directement la roadmap publique de ${SITE.name}.`,
-      },
+      { title: PAGE_TITLE },
+      { name: "description", content: PAGE_DESC },
+      { property: "og:title", content: PAGE_TITLE },
+      { property: "og:description", content: PAGE_DESC },
     ],
   }),
   component: SubmitPage,
