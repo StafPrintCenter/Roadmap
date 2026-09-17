@@ -4,6 +4,7 @@ import { Bug, Rocket, Zap } from "lucide-react";
 import { RoadmapShell } from "@/components/RoadmapShell";
 import { Pagination, usePageSlice } from "@/components/Pagination";
 import { changelog } from "@/data/featuresData";
+import { SITE } from "@/data/site";
 
 export const Route = createFileRoute("/changelog")({
   head: () => ({
@@ -12,7 +13,7 @@ export const Route = createFileRoute("/changelog")({
       {
         name: "description",
         content:
-          "Historique complet des versions de l'écosystème STAF PRINT CENTER : nouveautés, améliorations et correctifs par release.",
+          `Historique complet des versions de l'écosystème ${SITE.name} : nouveautés, améliorations et correctifs par release.`,
       },
       { property: "og:title", content: "Notes de version - SPC Roadmap" },
       {
