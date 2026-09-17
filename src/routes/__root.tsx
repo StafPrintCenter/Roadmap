@@ -6,7 +6,6 @@ import appCss from "../styles.css?url";
 import { SITE, SITE_LINK } from "@/data/site";
 import logo from "@/assets/logos.json";
 import { NotFoundComponent, ErrorComponent } from "@/components/errors";
-import { ThemeProvider } from "@/hooks/useTheme";
 
 const PAGE_TITLE = `${SITE.tool} - Suivi public des développements | ${SITE.name}`;
 const PAGE_DESC = `Suivi public des développements, jalons et versions de l'écosystème ${SITE.name}.`;
