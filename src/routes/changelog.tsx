@@ -6,20 +6,16 @@ import { Pagination, usePageSlice } from "@/components/Pagination";
 import { changelog } from "@/data/featuresData";
 import { SITE } from "@/data/site";
 
+const PAGE_TITLE = `Notes de version - ${SITE.tool} | ${SITE.name}`;
+const PAGE_DESC = `Historique complet des versions de l'écosystème ${SITE.name} : nouveautés, améliorations et correctifs par release.`;
+
 export const Route = createFileRoute("/changelog")({
   head: () => ({
     meta: [
-      { title: "Notes de version - SPC Roadmap" },
-      {
-        name: "description",
-        content:
-          `Historique complet des versions de l'écosystème ${SITE.name} : nouveautés, améliorations et correctifs par release.`,
-      },
-      { property: "og:title", content: "Notes de version - SPC Roadmap" },
-      {
-        property: "og:description",
-        content: "Toutes les nouveautés, améliorations et correctifs déployés chez STAF PRINT.",
-      },
+      { title: PAGE_TITLE },
+      { name: "description", content: PAGE_DESC },
+      { property: "og:title", content: PAGE_TITLE },
+      { property: "og:description", content: PAGE_DESC },
     ],
   }),
   component: ChangelogPage,
