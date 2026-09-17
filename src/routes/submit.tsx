@@ -17,13 +17,13 @@ import { useSubmissions } from "@/hooks/useSubmissions";
 export const Route = createFileRoute("/submit")({
   head: () => ({
     meta: [
-      { title: "Proposer une idée ou signaler un bug — SPC Roadmap" },
+      { title: "Proposer une idée ou signaler un bug - SPC Roadmap" },
       {
         name: "description",
         content:
           "Soumettez une idée de fonctionnalité ou un bug pour l'écosystème STAF PRINT CENTER : votre proposition rejoint le backlog en statut Sous Étude.",
       },
-      { property: "og:title", content: "Proposer une idée — SPC Roadmap" },
+      { property: "og:title", content: "Proposer une idée - SPC Roadmap" },
       {
         property: "og:description",
         content: "Votre retour alimente directement la roadmap publique de STAF PRINT CENTER.",
@@ -89,9 +89,8 @@ function SubmitPage() {
                 type="button"
                 onClick={() => setKind(k.id)}
                 aria-pressed={kind === k.id}
-                className={`rounded-xl px-4 py-2 text-sm font-semibold transition-colors ${
-                  kind === k.id ? "bg-primary text-primary-foreground" : "bg-secondary"
-                }`}
+                className={`rounded-xl px-4 py-2 text-sm font-semibold transition-colors ${kind === k.id ? "bg-primary text-primary-foreground" : "bg-secondary"
+                  }`}
               >
                 {k.label}
               </button>
