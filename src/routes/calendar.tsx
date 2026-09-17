@@ -21,6 +21,7 @@ import {
   type RoadmapFeature,
 } from "@/data/featuresData";
 import { cn } from "@/lib/utils";
+import { SITE } from "@/data/site";
 
 export const Route = createFileRoute("/calendar")({
   head: () => ({
@@ -29,13 +30,13 @@ export const Route = createFileRoute("/calendar")({
       {
         name: "description",
         content:
-          "Échéances mensuelles, jalons bêta, ateliers live et releases majeures de l'écosystème STAF PRINT CENTER, filtrables par sous-domaine.",
+          `Échéances mensuelles, jalons bêta, ateliers live et releases majeures de l'écosystème ${SITE.name}, filtrables par sous-domaine.`,
       },
       { property: "og:title", content: "Calendrier & frise chronologique - SPC Roadmap" },
       {
         property: "og:description",
         content:
-          "Visualisez les livraisons trimestrielles et les jalons de l'écosystème STAF PRINT CENTER.",
+          `Visualisez les livraisons trimestrielles et les jalons de l'écosystème ${SITE.name}.`,
       },
     ],
   }),
