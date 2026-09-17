@@ -4,13 +4,7 @@ import { Activity, ArrowUpRight, Gauge, ThumbsUp, Timer } from "lucide-react";
 import { RoadmapShell } from "@/components/RoadmapShell";
 import { Pagination, usePageSlice } from "@/components/Pagination";
 import { ProgressBar, StatusBadge, SubdomainTag } from "@/components/roadmap/FeatureBits";
-import {
-  CATEGORIES,
-  STATUS_META,
-  STATUS_ORDER,
-  SUBDOMAINS,
-  features as baseFeatures,
-} from "@/data/featuresData";
+import { CATEGORIES, STATUS_META, STATUS_ORDER, SUBDOMAINS, features as baseFeatures } from "@/data/featuresData";
 import { useUpvotes } from "@/hooks/useUpvotes";
 import { useSubmissions } from "@/hooks/useSubmissions";
 import { cn } from "@/lib/utils";
