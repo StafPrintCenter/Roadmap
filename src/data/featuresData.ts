@@ -316,14 +316,14 @@ export interface Milestone {
 export const milestones: Milestone[] = [
   {
     id: "ms-1",
-    title: "Ouverture bêta — Assistant prépresse IA",
+    title: "Ouverture bêta - Assistant prépresse IA",
     date: "2026-02-02",
     subdomain: "ai.stafprint.com",
     type: "beta",
   },
   {
     id: "ms-2",
-    title: "Atelier live — Colorimétrie CMJN",
+    title: "Atelier live - Colorimétrie CMJN",
     date: "2026-03-11",
     subdomain: "instructor.stafprint.com",
     type: "workshop",
@@ -337,21 +337,21 @@ export const milestones: Milestone[] = [
   },
   {
     id: "ms-4",
-    title: "Bêta publique — Espace client",
+    title: "Bêta publique - Espace client",
     date: "2026-06-15",
     subdomain: "customer.stafprint.com",
     type: "beta",
   },
   {
     id: "ms-5",
-    title: "Atelier live — Grands formats & bâches",
+    title: "Atelier live - Grands formats & bâches",
     date: "2026-09-24",
     subdomain: "student.stafprint.com",
     type: "workshop",
   },
   {
     id: "ms-6",
-    title: "Release v2.5 — API partenaires",
+    title: "Release v2.5 - API partenaires",
     date: "2026-11-30",
     subdomain: "docs.stafprint.com",
     type: "release",
