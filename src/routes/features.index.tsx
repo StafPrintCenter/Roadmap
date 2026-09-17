@@ -16,18 +16,10 @@ const PAGE_DESC = `Tableau de bord du backlog STAF PRINT : progression moyenne, 
 export const Route = createFileRoute("/features/")({
   head: () => ({
     meta: [
-      { title: "Priorités & analyses du backlog - SPC Roadmap" },
-      {
-        name: "description",
-        content:
-          "Tableau de bord du backlog STAF PRINT : progression moyenne, répartition par plateforme et catégorie, classement des priorités votées par la communauté.",
-      },
-      { property: "og:title", content: "Priorités & analyses du backlog - SPC Roadmap" },
-      {
-        property: "og:description",
-        content:
-          `Chiffres clés, répartition et classement des priorités de l'écosystème ${SITE.name}.`,
-      },
+      { title: PAGE_TITLE },
+      { name: "description", content: PAGE_DESC },
+      { property: "og:title", content: PAGE_TITLE },
+      { property: "og:description", content: PAGE_DESC },
     ],
   }),
   component: FeaturesInsights,
