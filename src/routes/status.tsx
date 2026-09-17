@@ -7,13 +7,13 @@ import { cn } from "@/lib/utils";
 export const Route = createFileRoute("/status")({
   head: () => ({
     meta: [
-      { title: "État des services — SPC Roadmap" },
+      { title: "État des services - SPC Roadmap" },
       {
         name: "description",
         content:
           "Disponibilité et temps de réponse de chaque plateforme de l'écosystème STAF PRINT CENTER : site, docs, IA, arcade, espaces apprenant, formateur et client.",
       },
-      { property: "og:title", content: "État des services — SPC Roadmap" },
+      { property: "og:title", content: "État des services - SPC Roadmap" },
       {
         property: "og:description",
         content: "Uptime en temps réel de tous les sous-domaines STAF PRINT CENTER.",
@@ -122,7 +122,7 @@ function StatusPage() {
                 {s.history.map((h, i) => (
                   <span
                     key={i}
-                    title={`Jour ${i + 1} — ${h}%`}
+                    title={`Jour ${i + 1} - ${h}%`}
                     className={cn(
                       "h-8 flex-1 rounded-sm",
                       h >= 99.9 ? "bg-done" : h >= 99 ? "bg-dev" : "bg-destructive",
