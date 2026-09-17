@@ -4,12 +4,6 @@
 
 @custom-variant dark (&:is(.dark *));
 
-/*
- * SPC Roadmap design system — STAF PRINT CENTER.
- * Warm off-white / deep slate surfaces, signature amber-orange accent,
- * status colors for the roadmap pipeline.
- */
-
 @theme inline {
   --radius-sm: calc(var(--radius) - 4px);
   --radius-md: calc(var(--radius) - 2px);
