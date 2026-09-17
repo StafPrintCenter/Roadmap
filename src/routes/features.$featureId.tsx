@@ -18,9 +18,6 @@ import { useUpvotes } from "@/hooks/useUpvotes";
 import { useSubmissions } from "@/hooks/useSubmissions";
 import { SITE } from "@/data/site";
 
-const PAGE_TITLE = `Calendrier & frise chronologique - ${SITE.tool} | ${SITE.name}`;
-const PAGE_DESC = `Échéances mensuelles, jalons bêta, ateliers live et releases majeures de l'écosystème ${SITE.name}, filtrables par sous-domaine.`;
-
 export const Route = createFileRoute("/features/$featureId")({
   loader: ({ params }) => {
     const feature = baseFeatures.find((f) => f.id === params.featureId);
