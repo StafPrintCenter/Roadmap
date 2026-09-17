@@ -3,6 +3,7 @@ import { AlertTriangle, CheckCircle2, Wrench } from "lucide-react";
 import { RoadmapShell } from "@/components/RoadmapShell";
 import { services } from "@/data/featuresData";
 import { cn } from "@/lib/utils";
+import { SITE } from "@/data/site";
 
 export const Route = createFileRoute("/status")({
   head: () => ({
@@ -11,12 +12,12 @@ export const Route = createFileRoute("/status")({
       {
         name: "description",
         content:
-          "Disponibilité et temps de réponse de chaque plateforme de l'écosystème STAF PRINT CENTER : site, docs, IA, arcade, espaces apprenant, formateur et client.",
+          `Disponibilité et temps de réponse de chaque plateforme de l'écosystème ${SITE.name} : site, docs, IA, arcade, espaces apprenant, formateur et client.`,
       },
       { property: "og:title", content: "État des services - SPC Roadmap" },
       {
         property: "og:description",
-        content: "Uptime en temps réel de tous les sous-domaines STAF PRINT CENTER.",
+        content: `Uptime en temps réel de tous les sous-domaines ${SITE.name}.`,
       },
     ],
   }),
