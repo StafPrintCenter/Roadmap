@@ -14,6 +14,7 @@ import {
 import { useUpvotes } from "@/hooks/useUpvotes";
 import { useSubmissions } from "@/hooks/useSubmissions";
 import { cn } from "@/lib/utils";
+import { SITE } from "@/data/site";
 
 export const Route = createFileRoute("/features/")({
   head: () => ({
@@ -28,7 +29,7 @@ export const Route = createFileRoute("/features/")({
       {
         property: "og:description",
         content:
-          "Chiffres clés, répartition et classement des priorités de l'écosystème STAF PRINT CENTER.",
+          `Chiffres clés, répartition et classement des priorités de l'écosystème ${SITE.name}.`,
       },
     ],
   }),
