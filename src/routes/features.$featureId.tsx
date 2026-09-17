@@ -227,7 +227,7 @@ function FeatureDetail() {
             <ol className="mt-4 space-y-3 border-l border-border pl-4">
               {updatesTimeline.map((u) => (
                 <li key={u.date} className="relative">
-                  <span className="absolute -left-[1.32rem] mt-1.5 size-2 rounded-full bg-primary" />
+                  <span className="absolute left-[-1.32rem] mt-1.5 size-2 rounded-full bg-primary" />
                   <p className="font-mono text-[10px] text-muted-foreground">
                     {new Date(u.date).toLocaleDateString("fr-FR")}
                   </p>
