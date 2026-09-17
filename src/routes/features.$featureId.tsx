@@ -16,6 +16,10 @@ import {
 } from "@/data/featuresData";
 import { useUpvotes } from "@/hooks/useUpvotes";
 import { useSubmissions } from "@/hooks/useSubmissions";
+import { SITE } from "@/data/site";
+
+const PAGE_TITLE = `Calendrier & frise chronologique - ${SITE.tool} | ${SITE.name}`;
+const PAGE_DESC = `Échéances mensuelles, jalons bêta, ateliers live et releases majeures de l'écosystème ${SITE.name}, filtrables par sous-domaine.`;
 
 export const Route = createFileRoute("/features/$featureId")({
   loader: ({ params }) => {
@@ -30,16 +34,16 @@ export const Route = createFileRoute("/features/$featureId")({
     if (!f) {
       return {
         meta: [
-          { title: "Fonctionnalité indisponible - SPC Roadmap" },
+          { title: `Fonctionnalité indisponible - ${SITE.tool}` },
           { name: "robots", content: "noindex" },
         ],
       };
     }
     return {
       meta: [
-        { title: `${f.title} - SPC Roadmap` },
+        { title: `${f.title} - ${SITE.tool}` },
         { name: "description", content: f.description.slice(0, 155) },
-        { property: "og:title", content: `${f.title} - SPC Roadmap` },
+        { property: "og:title", content: `${f.title} - ${SITE.tool}` },
         { property: "og:description", content: f.description.slice(0, 155) },
       ],
     };
