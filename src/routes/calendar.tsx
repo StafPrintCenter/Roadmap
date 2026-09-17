@@ -25,13 +25,13 @@ import { cn } from "@/lib/utils";
 export const Route = createFileRoute("/calendar")({
   head: () => ({
     meta: [
-      { title: "Calendrier & frise chronologique — SPC Roadmap" },
+      { title: "Calendrier & frise chronologique - SPC Roadmap" },
       {
         name: "description",
         content:
           "Échéances mensuelles, jalons bêta, ateliers live et releases majeures de l'écosystème STAF PRINT CENTER, filtrables par sous-domaine.",
       },
-      { property: "og:title", content: "Calendrier & frise chronologique — SPC Roadmap" },
+      { property: "og:title", content: "Calendrier & frise chronologique - SPC Roadmap" },
       {
         property: "og:description",
         content:
@@ -174,7 +174,7 @@ function CalendarPage() {
           <option value="">Aller à une fonctionnalité…</option>
           {features.map((f) => (
             <option key={f.id} value={f.id}>
-              {new Date(f.targetReleaseDate).toLocaleDateString("fr-FR")} — {f.title}
+              {new Date(f.targetReleaseDate).toLocaleDateString("fr-FR")} - {f.title}
             </option>
           ))}
         </select>
