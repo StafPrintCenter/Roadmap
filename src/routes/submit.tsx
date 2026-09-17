@@ -13,6 +13,7 @@ import {
   type Subdomain,
 } from "@/data/featuresData";
 import { useSubmissions } from "@/hooks/useSubmissions";
+import { SITE } from "@/data/site";
 
 export const Route = createFileRoute("/submit")({
   head: () => ({
@@ -21,12 +22,12 @@ export const Route = createFileRoute("/submit")({
       {
         name: "description",
         content:
-          "Soumettez une idée de fonctionnalité ou un bug pour l'écosystème STAF PRINT CENTER : votre proposition rejoint le backlog en statut Sous Étude.",
+          `Soumettez une idée de fonctionnalité ou un bug pour l'écosystème ${SITE.name} : votre proposition rejoint le backlog en statut Sous Étude.`,
       },
       { property: "og:title", content: "Proposer une idée - SPC Roadmap" },
       {
         property: "og:description",
-        content: "Votre retour alimente directement la roadmap publique de STAF PRINT CENTER.",
+        content: `Votre retour alimente directement la roadmap publique de ${SITE.name}.`,
       },
     ],
   }),
@@ -53,7 +54,7 @@ function SubmitPage() {
               toast.error("Le titre doit contenir au moins 4 caractères.");
               return;
             }
-            const id = `usr-${Date.now()}`;
+            const id = `usr- ${Date.now()}`;
             addSubmission({
               id,
               title: title.trim(),
@@ -66,7 +67,8 @@ function SubmitPage() {
               upvotes: 1,
               progressPercentage: 0,
               targetReleaseDate: new Date(
-                `2026-${String(QUARTERS.indexOf(quarter) * 3 + 3).padStart(2, "0")}-15`,
+                `2026 - ${String(QUARTERS.indexOf(quarter) * 3 + 3).padStart(2, "0")
+                } - 15`,
               ).toISOString(),
               quarter,
             });
@@ -89,7 +91,7 @@ function SubmitPage() {
                 type="button"
                 onClick={() => setKind(k.id)}
                 aria-pressed={kind === k.id}
-                className={`rounded-xl px-4 py-2 text-sm font-semibold transition-colors ${kind === k.id ? "bg-primary text-primary-foreground" : "bg-secondary"
+                className={`rounded - xl px - 4 py - 2 text - sm font - semibold transition - colors ${kind === k.id ? "bg-primary text-primary-foreground" : "bg-secondary"
                   }`}
               >
                 {k.label}
