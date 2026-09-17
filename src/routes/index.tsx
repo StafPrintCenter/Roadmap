@@ -75,7 +75,7 @@ function Index() {
           </span>
           <h2 className="mt-4 font-display text-3xl font-bold leading-tight sm:text-5xl">
             Ce que nous construisons pour{" "}
-            <span className="text-primary">STAF PRINT CENTER</span>
+            <span className="text-primary">{SITE.name}</span>
           </h2>
           <p className="mt-4 text-sm text-muted-foreground sm:text-base">
             Impression, formation, IA, gamification et infrastructure : suivez chaque évolution de
