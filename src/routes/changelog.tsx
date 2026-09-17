@@ -39,7 +39,7 @@ function ChangelogPage() {
       <ol className="relative space-y-8 border-l border-border pl-6 sm:pl-8">
         {slice.map((release) => (
           <li key={release.version} className="relative">
-            <span className="absolute -left-[2.05rem] grid size-7 place-items-center rounded-full bg-primary font-mono text-[9px] font-bold text-primary-foreground sm:-left-[2.55rem]">
+            <span className="absolute left-[-2.05rem] grid size-7 place-items-center rounded-full bg-primary font-mono text-[9px] font-bold text-primary-foreground sm:left-[-2.55rem]">
               {release.version.replace("v", "")}
             </span>
             <article className="rounded-2xl border border-border bg-card p-5">
