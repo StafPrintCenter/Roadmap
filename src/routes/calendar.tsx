@@ -320,7 +320,7 @@ function CalendarPage() {
               const Icon = MILESTONE_ICON[m.type];
               return (
                 <li key={m.id} className="relative">
-                  <span className="absolute -left-[1.9rem] grid size-6 place-items-center rounded-full bg-primary text-primary-foreground">
+                  <span className="absolute left-[-1.9rem] grid size-6 place-items-center rounded-full bg-primary text-primary-foreground">
                     <Icon className="size-3" />
                   </span>
                   <p className="text-sm font-semibold">{m.title}</p>
