@@ -18,13 +18,13 @@ import { cn } from "@/lib/utils";
 export const Route = createFileRoute("/features/")({
   head: () => ({
     meta: [
-      { title: "Priorités & analyses du backlog — SPC Roadmap" },
+      { title: "Priorités & analyses du backlog - SPC Roadmap" },
       {
         name: "description",
         content:
           "Tableau de bord du backlog STAF PRINT : progression moyenne, répartition par plateforme et catégorie, classement des priorités votées par la communauté.",
       },
-      { property: "og:title", content: "Priorités & analyses du backlog — SPC Roadmap" },
+      { property: "og:title", content: "Priorités & analyses du backlog - SPC Roadmap" },
       {
         property: "og:description",
         content:
