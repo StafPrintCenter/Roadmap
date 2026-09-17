@@ -1,5 +1,6 @@
 import { Link } from "@tanstack/react-router";
 import { SUBDOMAINS } from "@/data/featuresData";
+import { SITE } from "@/data/site";
 
 export function PageFooter() {
   return (
@@ -13,8 +14,7 @@ export function PageFooter() {
             <span className="font-display text-sm font-bold">SPC Roadmap</span>
           </div>
           <p className="mt-3 max-w-xs text-sm text-muted-foreground">
-            La plateforme publique de transparence et de planification de l'écosystème STAF PRINT
-            CENTER.
+            La plateforme publique de transparence et de planification de l'écosystème {SITE.name}.
           </p>
         </div>
 
@@ -56,7 +56,7 @@ export function PageFooter() {
       </div>
       <div className="border-t border-border">
         <p className="mx-auto max-w-7xl px-4 py-5 font-mono text-xs text-muted-foreground sm:px-6">
-          © {new Date().getFullYear()} STAF PRINT CENTER — roadmap.stafprint.com
+          © {new Date().getFullYear()} {SITE.tool} - roadmap.stafprint.com
         </p>
       </div>
     </footer>
