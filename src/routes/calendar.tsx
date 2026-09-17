@@ -3,28 +3,20 @@ import { useMemo, useState } from "react";
 import { CalendarDays, ChevronLeft, ChevronRight, CornerDownRight, Flag, PartyPopper, Rocket } from "lucide-react";
 import { RoadmapShell } from "@/components/RoadmapShell";
 import { StatusBadge, SubdomainTag } from "@/components/roadmap/FeatureBits";
-import {
-  QUARTERS, SUBDOMAINS, features, milestones,
-  type Milestone, type Quarter, type RoadmapFeature
-} from "@/data/featuresData";
+import { QUARTERS, SUBDOMAINS, features, milestones, type Milestone, type Quarter, type RoadmapFeature } from "@/data/featuresData";
 import { cn } from "@/lib/utils";
 import { SITE } from "@/data/site";
+
+const PAGE_TITLE = `Calendrier & frise chronologique - ${SITE.tool} | ${SITE.name}`;
+const PAGE_DESC = `Échéances mensuelles, jalons bêta, ateliers live et releases majeures de l'écosystème ${SITE.name}, filtrables par sous-domaine.`;
 
 export const Route = createFileRoute("/calendar")({
   head: () => ({
     meta: [
-      { title: "Calendrier & frise chronologique - SPC Roadmap" },
-      {
-        name: "description",
-        content:
-          `Échéances mensuelles, jalons bêta, ateliers live et releases majeures de l'écosystème ${SITE.name}, filtrables par sous-domaine.`,
-      },
-      { property: "og:title", content: "Calendrier & frise chronologique - SPC Roadmap" },
-      {
-        property: "og:description",
-        content:
-          `Visualisez les livraisons trimestrielles et les jalons de l'écosystème ${SITE.name}.`,
-      },
+      { title: PAGE_TITLE },
+      { name: "description", content: PAGE_DESC },
+      { property: "og:title", content: PAGE_TITLE },
+      { property: "og:description", content: PAGE_DESC },
     ],
   }),
   component: CalendarPage,
