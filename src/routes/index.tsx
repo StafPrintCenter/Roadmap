@@ -4,13 +4,7 @@ import { Columns3, LayoutGrid, List, Sparkles } from "lucide-react";
 import { RoadmapShell } from "@/components/RoadmapShell";
 import { Pagination, usePageSlice } from "@/components/Pagination";
 import { FeatureCard, StatusBadge } from "@/components/roadmap/FeatureBits";
-import {
-  STATUS_META,
-  STATUS_ORDER,
-  SUBDOMAINS,
-  features as baseFeatures,
-  type FeatureStatus,
-} from "@/data/featuresData";
+import { STATUS_META, STATUS_ORDER, SUBDOMAINS, features as baseFeatures, type FeatureStatus } from "@/data/featuresData";
 import { useUpvotes } from "@/hooks/useUpvotes";
 import { useSubmissions } from "@/hooks/useSubmissions";
 import { cn } from "@/lib/utils";
