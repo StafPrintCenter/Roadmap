@@ -2,6 +2,7 @@ import { Link, useRouterState } from "@tanstack/react-router";
 import { Menu, X } from "lucide-react";
 import { useState } from "react";
 import { ThemeToggle } from "./ThemeToggle";
+import { SITE } from "@/data/site";
 
 const NAV = [
   { to: "/", label: "Explorateur" },
@@ -14,7 +15,7 @@ const NAV = [
 const PAGE_META: Record<string, { title: string; subtitle: string }> = {
   "/": {
     title: "Explorateur de roadmap",
-    subtitle: "Tout ce que nous construisons pour l'écosystème STAF PRINT CENTER.",
+    subtitle: `Tout ce que nous construisons pour l'écosystème ${SITE.name}.`,
   },
   "/calendar": {
     title: "Calendrier & frise",
