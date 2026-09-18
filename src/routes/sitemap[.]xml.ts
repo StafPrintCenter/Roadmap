@@ -43,7 +43,7 @@ export const Route = createFileRoute("/sitemap.xml")({
         // // 3. Ajout des jeux dynamiques
         // for (const game of GAMES) {
         // Support articles
-        for (const article of supportArticles) {
+        for (const f of features) {
           entries.push({
             path: `/support/${article.category}/${article.slug}`,
             lastmod: TODAY,
