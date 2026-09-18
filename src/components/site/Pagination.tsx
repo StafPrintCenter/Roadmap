@@ -44,7 +44,7 @@ export function Pagination({
         onClick={() => onChange(Math.max(1, page - 1))}
         disabled={page === 1}
         aria-label="Page précédente"
-        className="grid size-9 place-items-center rounded-xl border border-border bg-card text-muted-foreground transition-colors hover:bg-secondary hover:text-foreground disabled:opacity-40"
+        className="grid size-9 place-items-center rounded-xl border border-border bg-card text-muted-foreground transition-colors hover:bg-secondary hover:text-foreground disabled:opacity-40 cursor-pointer disabled:cursor-not-allowed"
       >
         <ChevronLeft className="size-4" />
       </button>
@@ -64,7 +64,7 @@ export function Pagination({
               "min-w-9 rounded-xl border px-3 py-2 font-mono text-xs font-semibold transition-colors",
               p === page
                 ? "border-primary bg-primary text-primary-foreground"
-                : "border-border bg-card text-muted-foreground hover:bg-secondary hover:text-foreground",
+                : "border-border bg-card text-muted-foreground hover:bg-secondary hover:text-foreground cursor-pointer",
             )}
           >
             {p}
@@ -77,7 +77,7 @@ export function Pagination({
         onClick={() => onChange(Math.min(pageCount, page + 1))}
         disabled={page === pageCount}
         aria-label="Page suivante"
-        className="grid size-9 place-items-center rounded-xl border border-border bg-card text-muted-foreground transition-colors hover:bg-secondary hover:text-foreground disabled:opacity-40"
+        className="grid size-9 place-items-center rounded-xl border border-border bg-card text-muted-foreground transition-colors hover:bg-secondary hover:text-foreground disabled:opacity-40 cursor-pointer disabled:cursor-not-allowed"
       >
         <ChevronRight className="size-4" />
       </button>
