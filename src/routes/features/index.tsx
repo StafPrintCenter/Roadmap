@@ -3,7 +3,7 @@ import { useMemo, useState } from "react";
 import { Activity, ArrowUpRight, Gauge, ThumbsUp, Timer } from "lucide-react";
 import { RoadmapShell, Pagination, usePageSlice } from "@/components/site";
 import { ProgressBar, StatusBadge, SubdomainTag } from "@/components/roadmap/FeatureBits";
-import { roadmapFeatures as baseFeatures } from "@/data/features";
+import { roadmapFeatures } from "@/data/features";
 import { CATEGORIES, SUBDOMAINS, STATUS_META, STATUS_ORDER } from "@/data/utils";
 import { useUpvotes } from "@/hooks/useUpvotes";
 import { useSubmissions } from "@/hooks/useSubmissions";
@@ -32,7 +32,7 @@ function FeaturesInsights() {
   const { submissions } = useSubmissions();
   const [page, setPage] = useState(1);
 
-  const all = useMemo(() => [...submissions, ...baseFeatures], [submissions]);
+  const all = useMemo(() => [...submissions, ...roadmapFeatures], [submissions]);
 
   const votesOf = (id: string, base: number) => base + bonus(id);
 
