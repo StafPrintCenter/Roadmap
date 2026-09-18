@@ -1,20 +1,7 @@
 import { SITE, SITE_LINK } from "@/data/site";
 import { stripProtocol } from "@/lib/domain";
 
-export type FeatureCategory =
-  | "Impression & PAO"
-  | "Formations"
-  | "IA & Outils"
-  | "Gamification"
-  | "Infrastructure";
 
-export interface Milestone {
-  id: string;
-  title: string;
-  date: string;
-  subdomain: Subdomain;
-  type: "beta" | "release" | "workshop";
-}
 
 export const milestones: Milestone[] = [
   {
