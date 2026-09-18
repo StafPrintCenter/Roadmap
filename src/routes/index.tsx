@@ -37,7 +37,7 @@ function Index() {
   const { toggleVote, hasVoted, bonus } = useUpvotes();
   const { submissions } = useSubmissions();
 
-  const all = useMemo(() => [...submissions, ...baseFeatures], [submissions]);
+  const all = useMemo(() => [...submissions, ...roadmapFeatures], [submissions]);
 
   const filtered = useMemo(() => {
     const list = all.filter((f) => subdomain === "all" || f.subdomain === subdomain);
