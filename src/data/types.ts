@@ -23,3 +23,11 @@ export interface RoadmapFeature {
   targetReleaseDate: string;
   quarter: Quarter;
 }
+
+export interface Milestone {
+  id: string;
+  title: string;
+  date: string;
+  subdomain: Subdomain;
+  type: "beta" | "release" | "workshop";
+}
