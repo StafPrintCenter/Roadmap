@@ -55,7 +55,27 @@ export const Route = createFileRoute("/sitemap.xml")({
           });
         }
 
-        // 4. Génération XML
+        // 4. Entrées dynamiques - Changelog
+        for (const c of changelog) {
+          entries.push({
+            path: `/changelog#${c.version}`,
+            lastmod: formatDate(c.date),
+            changefreq: "monthly",
+            priority: "0.6",
+          });
+        }
+
+        // 5. Entrées dynamiques - Calendrier / Milestones
+        for (const m of milestones) {
+          entries.push({
+            path: `/calendar#${m.id}`,
+            lastmod: formatDate(m.date),
+            changefreq: "monthly",
+            priority: "0.5",
+          });
+        }
+
+        // 6. Génération du flux XML
         const urls = entries.map((e) => {
           const cleanPath = e.path.startsWith("/") ? e.path : `/${e.path}`;
           const fullUrl = `${origin}${cleanPath}`;
