@@ -3,7 +3,7 @@ import { useMemo, useState } from "react";
 import { CalendarDays, ChevronLeft, ChevronRight, CornerDownRight, Flag, PartyPopper, Rocket } from "lucide-react";
 import { RoadmapShell } from "@/components/site";
 import { StatusBadge, SubdomainTag } from "@/components/roadmap/FeatureBits";
-import { features } from "@/data/featureList";
+import { features } from "@/data/features";
 import { milestones } from "@/data/milestone";
 import type { RoadmapFeature, Quarter, Milestone } from "@/data/types";
 import { SUBDOMAINS, QUARTERS } from "@/data/utils";
