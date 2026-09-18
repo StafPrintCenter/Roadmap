@@ -4,9 +4,8 @@ import { Lightbulb, Send } from "lucide-react";
 import { toast } from "sonner";
 import { RoadmapShell } from "@/components/site";
 import { StatusBadge, SubdomainTag } from "@/components/roadmap/FeatureBits";
-import { CATEGORIES, } from "@/data/featuresData";
 import { type FeatureCategory, type Quarter, type Subdomain, QUARTERS } from "@/data";
-import { SUBDOMAINS } from "@/data/utils";
+import { CATEGORIES, SUBDOMAINS } from "@/data/utils";
 import { useSubmissions } from "@/hooks/useSubmissions";
 import { SITE } from "@/data/site";
 
