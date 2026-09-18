@@ -1,6 +1,7 @@
 import { Link } from "@tanstack/react-router";
 import { ArrowUpRight, ChevronUp } from "lucide-react";
-import { STATUS_META, type RoadmapFeature } from "@/data/featuresData";
+import { STATUS_META, } from "@/data/featuresData";
+import { type RoadmapFeature } from "@/data";
 import { cn } from "@/lib/utils";
 
 export function StatusBadge({ status, className }: { status: RoadmapFeature["status"]; className?: string }) {
