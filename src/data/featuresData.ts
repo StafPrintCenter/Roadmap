@@ -20,14 +20,6 @@ export type FeatureCategory =
   | "Gamification"
   | "Infrastructure";
 
-export const CATEGORIES: FeatureCategory[] = [
-  "Impression & PAO",
-  "Formations",
-  "IA & Outils",
-  "Gamification",
-  "Infrastructure",
-];
-
 export const STATUS_META: Record<
   FeatureStatus,
   { label: string; emoji: string; color: string; soft: string; text: string }
