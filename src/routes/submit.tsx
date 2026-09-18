@@ -4,7 +4,11 @@ import { Lightbulb, Send } from "lucide-react";
 import { toast } from "sonner";
 import { RoadmapShell } from "@/components/site";
 import { StatusBadge, SubdomainTag } from "@/components/roadmap/FeatureBits";
-import { CATEGORIES, QUARTERS, SUBDOMAINS, type FeatureCategory, type Quarter, type Subdomain } from "@/data/featuresData";
+import { CATEGORIES, } from "@/data/featuresData";
+import {
+  type FeatureCategory, type Quarter, type Subdomain,
+  QUARTERS, SUBDOMAINS,
+} from "@/data";
 import { useSubmissions } from "@/hooks/useSubmissions";
 import { SITE } from "@/data/site";
 
