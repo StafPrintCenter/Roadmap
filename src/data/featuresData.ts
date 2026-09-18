@@ -1,15 +1,20 @@
 import { SITE, SITE_LINK } from "@/data/site";
 import { stripProtocol } from "@/lib/domain";
 
-export type Subdomain =
-  | "stafprint.com"
-  | "docs.stafprint.com"
-  | "ai.stafprint.com"
-  | "arcade.stafprint.com"
-  | "go.stafprint.com"
-  | "student.stafprint.com"
-  | "instructor.stafprint.com"
-  | "customer.stafprint.com";
+// Dynamic Subdomain Resolution strictly derived from SITE_LINK
+export const SUBDOMAIN_URL_MAP = {
+  [stripProtocol(SITE_LINK.landingUrl)]: SITE_LINK.landingUrl,
+  [stripProtocol(SITE_LINK.docsUrl)]: SITE_LINK.docsUrl,
+  [stripProtocol(SITE_LINK.aiUrl)]: SITE_LINK.aiUrl,
+  [stripProtocol(SITE_LINK.arcadeUrl)]: SITE_LINK.arcadeUrl,
+  [stripProtocol(SITE_LINK.shortUrl)]: SITE_LINK.shortUrl,
+  [stripProtocol(SITE_LINK.studentUrl)]: SITE_LINK.studentUrl,
+  [stripProtocol(SITE_LINK.instructorUrl)]: SITE_LINK.instructorUrl,
+} as const;
+
+export type SubdomainKey = keyof typeof SUBDOMAIN_URL_MAP;
+
+export type Subdomain = string;
 
 export type FeatureStatus = "under-consideration" | "in-progress" | "in-beta" | "completed";
 
@@ -35,16 +40,7 @@ export interface RoadmapFeature {
   quarter: Quarter;
 }
 
-export const SUBDOMAINS: Subdomain[] = [
-  "stafprint.com",
-  "docs.stafprint.com",
-  "ai.stafprint.com",
-  "arcade.stafprint.com",
-  "go.stafprint.com",
-  "student.stafprint.com",
-  "instructor.stafprint.com",
-  "customer.stafprint.com",
-];
+export const SUBDOMAINS: Subdomain[] = Object.keys(SUBDOMAIN_URL_MAP);
 
 export const CATEGORIES: FeatureCategory[] = [
   "Impression & PAO",
@@ -103,7 +99,7 @@ export const features: RoadmapFeature[] = [
     title: "Devis d'impression instantané",
     description:
       "Un moteur de calcul temps réel qui estime le coût d'un travail d'impression (format, papier, façonnage, quantité) directement depuis le site vitrine, avec export PDF du devis et envoi automatique par e-mail au client.",
-    subdomain: "stafprint.com",
+    subdomain: stripProtocol(SITE_LINK.landingUrl),
     status: "in-progress",
     category: "Impression & PAO",
     upvotes: 248,
@@ -116,7 +112,7 @@ export const features: RoadmapFeature[] = [
     title: "Assistant IA de préparation de fichiers",
     description:
       "Analyse automatique des fichiers envoyés (fonds perdus, profils colorimétriques, résolution) avec correction assistée par IA et rapport de conformité prépresse avant validation du bon à tirer.",
-    subdomain: "ai.stafprint.com",
+    subdomain: stripProtocol(SITE_LINK.aiUrl),
     status: "in-beta",
     category: "IA & Outils",
     upvotes: 412,
@@ -129,7 +125,7 @@ export const features: RoadmapFeature[] = [
     title: "Générateur de maquettes IA",
     description:
       "Génération de propositions graphiques (flyers, cartes de visite, bâches) à partir d'un brief textuel, avec déclinaisons éditables exportables vers les outils PAO de l'atelier.",
-    subdomain: "ai.stafprint.com",
+    subdomain: stripProtocol(SITE_LINK.aiUrl),
     status: "under-consideration",
     category: "IA & Outils",
     upvotes: 331,
@@ -142,7 +138,7 @@ export const features: RoadmapFeature[] = [
     title: "Parcours certifiants PAO",
     description:
       "Refonte complète des parcours de formation Illustrator / Photoshop / InDesign en modules certifiants, avec évaluations progressives et attestation vérifiable par QR code.",
-    subdomain: "student.stafprint.com",
+    subdomain: stripProtocol(SITE_LINK.studentUrl),
     status: "in-progress",
     category: "Formations",
     upvotes: 189,
@@ -155,7 +151,7 @@ export const features: RoadmapFeature[] = [
     title: "Tableau de bord formateur",
     description:
       "Espace dédié aux instructeurs : suivi de progression des apprenants, planification des sessions, correction des rendus et statistiques d'assiduité par cohorte.",
-    subdomain: "instructor.stafprint.com",
+    subdomain: stripProtocol(SITE_LINK.instructorUrl),
     status: "in-progress",
     category: "Formations",
     upvotes: 154,
@@ -168,7 +164,7 @@ export const features: RoadmapFeature[] = [
     title: "Arcade : ligue mensuelle",
     description:
       "Classements saisonniers, défis hebdomadaires et badges déblocables sur les mini-jeux de l'arcade, reliés au profil apprenant pour convertir les points en réductions atelier.",
-    subdomain: "arcade.stafprint.com",
+    subdomain: stripProtocol(SITE_LINK.arcadeUrl),
     status: "in-beta",
     category: "Gamification",
     upvotes: 276,
@@ -181,7 +177,7 @@ export const features: RoadmapFeature[] = [
     title: "Documentation technique v2",
     description:
       "Nouvelle architecture de la documentation : recherche instantanée, guides pas-à-pas illustrés, versionnage des articles et mode hors-ligne pour les équipes en atelier.",
-    subdomain: "docs.stafprint.com",
+    subdomain: stripProtocol(SITE_LINK.docsUrl),
     status: "completed",
     category: "Infrastructure",
     upvotes: 143,
@@ -194,7 +190,7 @@ export const features: RoadmapFeature[] = [
     title: "Raccourcisseur de liens go.",
     description:
       "Service interne de liens courts avec statistiques de clics, QR codes personnalisés aux couleurs STAF PRINT et expiration programmée pour les campagnes imprimées.",
-    subdomain: "go.stafprint.com",
+    subdomain: stripProtocol(SITE_LINK.shortUrl),
     status: "completed",
     category: "Infrastructure",
     upvotes: 97,
@@ -207,7 +203,7 @@ export const features: RoadmapFeature[] = [
     title: "Espace client & suivi de commande",
     description:
       "Portail client avec historique des commandes, suivi de production en temps réel (prépresse, impression, façonnage, livraison) et validation des BAT en ligne.",
-    subdomain: "customer.stafprint.com",
+    subdomain: stripProtocol(SITE_LINK.landingUrl),
     status: "in-progress",
     category: "Impression & PAO",
     upvotes: 365,
@@ -220,7 +216,7 @@ export const features: RoadmapFeature[] = [
     title: "Paiement mobile intégré",
     description:
       "Encaissement direct via mobile money et carte bancaire depuis l'espace client, avec reçus automatiques et rapprochement comptable exportable.",
-    subdomain: "customer.stafprint.com",
+    subdomain: stripProtocol(SITE_LINK.landingUrl),
     status: "under-consideration",
     category: "Infrastructure",
     upvotes: 421,
@@ -233,7 +229,7 @@ export const features: RoadmapFeature[] = [
     title: "Bibliothèque de gabarits imprimables",
     description:
       "Catalogue de gabarits prêts à l'emploi (formats normalisés, gabarits de découpe, chartes) téléchargeables et directement injectables dans une commande.",
-    subdomain: "stafprint.com",
+    subdomain: stripProtocol(SITE_LINK.landingUrl),
     status: "in-beta",
     category: "Impression & PAO",
     upvotes: 208,
@@ -246,7 +242,7 @@ export const features: RoadmapFeature[] = [
     title: "Mode hors-ligne apprenant",
     description:
       "Téléchargement des modules de cours pour un suivi sans connexion, avec synchronisation automatique de la progression au retour en ligne.",
-    subdomain: "student.stafprint.com",
+    subdomain: stripProtocol(SITE_LINK.studentUrl),
     status: "under-consideration",
     category: "Formations",
     upvotes: 172,
@@ -259,7 +255,7 @@ export const features: RoadmapFeature[] = [
     title: "Ateliers live & replays",
     description:
       "Diffusion d'ateliers en direct depuis l'atelier d'impression, chat de questions, et mise à disposition des replays chapitrés dans l'espace apprenant.",
-    subdomain: "instructor.stafprint.com",
+    subdomain: stripProtocol(SITE_LINK.instructorUrl),
     status: "under-consideration",
     category: "Formations",
     upvotes: 133,
@@ -272,7 +268,7 @@ export const features: RoadmapFeature[] = [
     title: "API publique écosystème",
     description:
       "API REST documentée permettant aux partenaires de créer des commandes, suivre la production et récupérer les catalogues produits de l'écosystème STAF PRINT.",
-    subdomain: "docs.stafprint.com",
+    subdomain: stripProtocol(SITE_LINK.docsUrl),
     status: "under-consideration",
     category: "Infrastructure",
     upvotes: 118,
@@ -285,7 +281,7 @@ export const features: RoadmapFeature[] = [
     title: "Quêtes d'onboarding gamifiées",
     description:
       "Un parcours de découverte de l'écosystème sous forme de quêtes : premier devis, premier fichier conforme, première formation suivie, récompensés par des points arcade.",
-    subdomain: "arcade.stafprint.com",
+    subdomain: stripProtocol(SITE_LINK.arcadeUrl),
     status: "under-consideration",
     category: "Gamification",
     upvotes: 88,
@@ -298,7 +294,7 @@ export const features: RoadmapFeature[] = [
     title: "Copilote support IA multilingue",
     description:
       "Assistant conversationnel formé sur la documentation STAF PRINT, capable de répondre en français et en anglais et d'escalader vers un conseiller humain.",
-    subdomain: "ai.stafprint.com",
+    subdomain: stripProtocol(SITE_LINK.aiUrl),
     status: "in-progress",
     category: "IA & Outils",
     upvotes: 295,
@@ -321,42 +317,42 @@ export const milestones: Milestone[] = [
     id: "ms-1",
     title: "Ouverture bêta - Assistant prépresse IA",
     date: "2026-02-02",
-    subdomain: "ai.stafprint.com",
+    subdomain: stripProtocol(SITE_LINK.aiUrl),
     type: "beta",
   },
   {
     id: "ms-2",
     title: "Atelier live - Colorimétrie CMJN",
     date: "2026-03-11",
-    subdomain: "instructor.stafprint.com",
+    subdomain: stripProtocol(SITE_LINK.instructorUrl),
     type: "workshop",
   },
   {
     id: "ms-3",
     title: "Release majeure v2.0 écosystème",
     date: "2026-05-20",
-    subdomain: "stafprint.com",
+    subdomain: stripProtocol(SITE_LINK.landingUrl),
     type: "release",
   },
   {
     id: "ms-4",
     title: "Bêta publique - Espace client",
     date: "2026-06-15",
-    subdomain: "customer.stafprint.com",
+    subdomain: stripProtocol(SITE_LINK.landingUrl),
     type: "beta",
   },
   {
     id: "ms-5",
     title: "Atelier live - Grands formats & bâches",
     date: "2026-09-24",
-    subdomain: "student.stafprint.com",
+    subdomain: stripProtocol(SITE_LINK.studentUrl),
     type: "workshop",
   },
   {
     id: "ms-6",
     title: "Release v2.5 - API partenaires",
     date: "2026-11-30",
-    subdomain: "docs.stafprint.com",
+    subdomain: stripProtocol(SITE_LINK.docsUrl),
     type: "release",
   },
 ];
@@ -375,7 +371,7 @@ export const changelog: ChangelogEntry[] = [
     title: "Refonte de l'écosystème",
     items: [
       { type: "new", text: "Nouvelle documentation technique avec recherche instantanée." },
-      { type: "new", text: "Raccourcisseur de liens go.stafprint.com avec QR codes." },
+      { type: "new", text: `Raccourcisseur de liens ${stripProtocol(SITE_LINK.shortUrl)} avec QR codes.` },
       { type: "improved", text: "Navigation unifiée entre tous les sous-domaines." },
       { type: "fixed", text: "Correction des exports PDF en profil CMJN sur Safari." },
     ],
@@ -385,7 +381,7 @@ export const changelog: ChangelogEntry[] = [
     date: "2025-12-10",
     title: "Arcade & gamification",
     items: [
-      { type: "new", text: "Classements hebdomadaires sur arcade.stafprint.com." },
+      { type: "new", text: `Classements hebdomadaires sur ${stripProtocol(SITE_LINK.arcadeUrl)}.` },
       { type: "improved", text: "Temps de chargement des mini-jeux réduit de 40%." },
       { type: "fixed", text: "Scores non enregistrés lors d'une déconnexion réseau." },
     ],
@@ -422,7 +418,7 @@ export interface ServiceStatus {
 
 export const services: ServiceStatus[] = [
   {
-    subdomain: "stafprint.com",
+    subdomain: stripProtocol(SITE_LINK.landingUrl),
     label: "Site principal",
     uptime: 99.98,
     state: "operational",
@@ -430,7 +426,7 @@ export const services: ServiceStatus[] = [
     history: [100, 100, 99.9, 100, 100, 99.97, 100, 100, 100, 99.99, 100, 100, 100, 100],
   },
   {
-    subdomain: "docs.stafprint.com",
+    subdomain: stripProtocol(SITE_LINK.docsUrl),
     label: "Documentation",
     uptime: 99.95,
     state: "operational",
@@ -438,7 +434,7 @@ export const services: ServiceStatus[] = [
     history: [100, 99.8, 100, 100, 100, 100, 99.9, 100, 100, 100, 100, 99.95, 100, 100],
   },
   {
-    subdomain: "ai.stafprint.com",
+    subdomain: stripProtocol(SITE_LINK.aiUrl),
     label: "Outils IA",
     uptime: 99.42,
     state: "degraded",
@@ -446,7 +442,7 @@ export const services: ServiceStatus[] = [
     history: [100, 99.2, 98.4, 100, 99.5, 100, 100, 98.9, 99.6, 100, 99.1, 100, 99.4, 98.7],
   },
   {
-    subdomain: "arcade.stafprint.com",
+    subdomain: stripProtocol(SITE_LINK.arcadeUrl),
     label: "Arcade",
     uptime: 99.87,
     state: "operational",
@@ -454,7 +450,7 @@ export const services: ServiceStatus[] = [
     history: [100, 100, 100, 99.6, 100, 100, 100, 99.8, 100, 100, 100, 100, 99.9, 100],
   },
   {
-    subdomain: "go.stafprint.com",
+    subdomain: stripProtocol(SITE_LINK.shortUrl),
     label: "Liens courts",
     uptime: 100,
     state: "operational",
@@ -462,7 +458,7 @@ export const services: ServiceStatus[] = [
     history: [100, 100, 100, 100, 100, 100, 100, 100, 100, 100, 100, 100, 100, 100],
   },
   {
-    subdomain: "student.stafprint.com",
+    subdomain: stripProtocol(SITE_LINK.studentUrl),
     label: "Espace apprenant",
     uptime: 99.76,
     state: "operational",
@@ -470,7 +466,7 @@ export const services: ServiceStatus[] = [
     history: [100, 100, 99.4, 100, 100, 99.8, 100, 100, 99.9, 100, 100, 100, 99.7, 100],
   },
   {
-    subdomain: "instructor.stafprint.com",
+    subdomain: stripProtocol(SITE_LINK.instructorUrl),
     label: "Espace formateur",
     uptime: 98.9,
     state: "maintenance",
@@ -478,7 +474,7 @@ export const services: ServiceStatus[] = [
     history: [100, 100, 100, 97.2, 98.1, 99.4, 100, 100, 98.8, 99.2, 100, 100, 99.5, 97.9],
   },
   {
-    subdomain: "customer.stafprint.com",
+    subdomain: stripProtocol(SITE_LINK.landingUrl),
     label: "Espace client",
     uptime: 99.68,
     state: "operational",
