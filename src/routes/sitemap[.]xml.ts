@@ -41,8 +41,6 @@ export const Route = createFileRoute("/sitemap.xml")({
         ];
 
         // // 3. Ajout des jeux dynamiques
-        // for (const game of GAMES) {
-        // Support articles
         // Fonctionnalités
         for (const f of features) {
           entries.push({
