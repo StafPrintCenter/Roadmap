@@ -1,6 +1,6 @@
 import { Link } from "@tanstack/react-router";
 import { ArrowUpRight, ChevronUp } from "lucide-react";
-import { STATUS_META, } from "@/data/featuresData";
+import { STATUS_META } from "@/data/utils";
 import { type RoadmapFeature } from "@/data";
 import { cn } from "@/lib/utils";
 
