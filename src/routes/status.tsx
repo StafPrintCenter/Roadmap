@@ -1,7 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { AlertTriangle, CheckCircle2, Wrench } from "lucide-react";
 import { RoadmapShell } from "@/components/site";
-import { services } from "@/data/featuresData";
+import { services } from "@/data/services";
 import { cn } from "@/lib/utils";
 import { SITE } from "@/data/site";
 
