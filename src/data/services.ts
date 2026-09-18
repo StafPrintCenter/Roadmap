@@ -1,16 +1,7 @@
 
-import type { Subdomain } from "./types";
+import type { ServiceStatus } from "./types";
 import { SITE_LINK } from "@/data/site";
 import { stripProtocol } from "@/lib/domain";
-
-interface ServiceStatus {
-  subdomain: Subdomain;
-  label: string;
-  uptime: number;
-  state: "operational" | "degraded" | "maintenance";
-  responseMs: number;
-  history: number[];
-}
 
 export const services: ServiceStatus[] = [
   {
