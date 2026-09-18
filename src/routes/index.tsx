@@ -1,7 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useMemo, useState } from "react";
 import { Columns3, LayoutGrid, List, Sparkles } from "lucide-react";
-import { RoadmapShell } from "@/components/RoadmapShell";
+import { RoadmapShell } from "@/components/site";
 import { Pagination, usePageSlice } from "@/components/Pagination";
 import { FeatureCard, StatusBadge } from "@/components/roadmap/FeatureBits";
 import { STATUS_META, STATUS_ORDER, SUBDOMAINS, features as baseFeatures, type FeatureStatus } from "@/data/featuresData";
