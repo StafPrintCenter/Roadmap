@@ -51,16 +51,6 @@ export const Route = createFileRoute("/sitemap.xml")({
           });
         }
 
-        // 3. Inclusion optionnelle des sous-domaines / filtres principaux
-        SUBDOMAINS.forEach((subdomain) => {
-          entries.push({
-            path: `/roadmap?subdomain=${encodeURIComponent(subdomain)}`,
-            lastmod: TODAY,
-            changefreq: "weekly",
-            priority: "0.5",
-          });
-        });
-
         // 4. Génération XML
         const urls = entries.map((e) => {
           const cleanPath = e.path.startsWith("/") ? e.path : `/${e.path}`;
