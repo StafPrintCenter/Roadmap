@@ -1,7 +1,7 @@
 import { SITE, SITE_LINK } from "@/data/site";
 import { stripProtocol } from "@/lib/domain";
 
-export interface ChangelogEntry {
+interface ChangelogEntry {
   version: string;
   date: string;
   title: string;
