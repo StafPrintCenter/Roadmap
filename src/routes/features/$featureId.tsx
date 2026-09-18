@@ -3,7 +3,11 @@ import { useMemo, useState } from "react";
 import { ArrowLeft, MessageSquare, Send } from "lucide-react";
 import { RoadmapShell } from "@/components/site";
 import { ProgressBar, StatusBadge, SubdomainTag, VoteButton } from "@/components/roadmap/FeatureBits";
-import { comments as mockComments, features as baseFeatures, updatesTimeline, type RoadmapFeature } from "@/data/featuresData";
+import { comments as mockComments, updatesTimeline } from "@/data/featuresData";
+import {
+  type RoadmapFeature,
+  features as baseFeatures,
+} from "@/data";
 import { useUpvotes } from "@/hooks/useUpvotes";
 import { useSubmissions } from "@/hooks/useSubmissions";
 import { SITE } from "@/data/site";
