@@ -2,7 +2,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import { useState } from "react";
 import { Bug, Rocket, Zap } from "lucide-react";
 import { RoadmapShell, Pagination, usePageSlice } from "@/components/site";
-import { changelog } from "@/data/featuresData";
+import { changelog } from "@/data/changelog";
 import { SITE } from "@/data/site";
 
 const PAGE_TITLE = `Notes de version - ${SITE.tool} | ${SITE.name}`;
