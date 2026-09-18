@@ -38,3 +38,12 @@ export interface ChangelogEntry {
   title: string;
   items: { type: "new" | "improved" | "fixed"; text: string }[];
 }
+
+export interface ServiceStatus {
+  subdomain: Subdomain;
+  label: string;
+  uptime: number;
+  state: "operational" | "degraded" | "maintenance";
+  responseMs: number;
+  history: number[];
+}
