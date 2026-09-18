@@ -1,4 +1,4 @@
-type Subdomain = string;
+export type Subdomain = string;
 
 export type FeatureStatus =
   "under-consideration"
@@ -18,3 +18,16 @@ export type Quarter =
   | "Q2 2026"
   | "Q3 2026"
   | "Q4 2026";
+
+export interface RoadmapFeature {
+  id: string;
+  title: string;
+  description: string;
+  subdomain: Subdomain;
+  status: FeatureStatus;
+  category: FeatureCategory;
+  upvotes: number;
+  progressPercentage: number;
+  targetReleaseDate: string;
+  quarter: Quarter;
+}
