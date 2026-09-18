@@ -3,7 +3,7 @@ import type { Subdomain } from "./types";
 import { SITE_LINK } from "@/data/site";
 import { stripProtocol } from "@/lib/domain";
 
-export interface ServiceStatus {
+interface ServiceStatus {
   subdomain: Subdomain;
   label: string;
   uptime: number;
