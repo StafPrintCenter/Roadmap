@@ -3,7 +3,11 @@ import { useMemo, useState } from "react";
 import { Columns3, LayoutGrid, List, Sparkles } from "lucide-react";
 import { RoadmapShell, Pagination, usePageSlice } from "@/components/site";
 import { FeatureCard, StatusBadge } from "@/components/roadmap/FeatureBits";
-import { STATUS_META, STATUS_ORDER, SUBDOMAINS, features as baseFeatures, type FeatureStatus } from "@/data/featuresData";
+import { STATUS_META, STATUS_ORDER } from "@/data/featuresData";
+import {
+  type FeatureStatus,
+  features as baseFeatures, SUBDOMAINS
+} from "@/data";
 import { useUpvotes } from "@/hooks/useUpvotes";
 import { useSubmissions } from "@/hooks/useSubmissions";
 import { cn } from "@/lib/utils";
