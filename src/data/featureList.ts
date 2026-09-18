@@ -1,4 +1,4 @@
-import { FeatureStatus, RoadmapFeature } from "./types";
+import type { RoadmapFeature } from "./types";
 import { SITE_LINK } from "@/data/site";
 import { stripProtocol } from "@/lib/domain";
 
