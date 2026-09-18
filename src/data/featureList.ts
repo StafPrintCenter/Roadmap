@@ -2,8 +2,6 @@ import { FeatureStatus, FeatureCategory, Quarter, RoadmapFeature } from "./types
 import { SITE_LINK } from "@/data/site";
 import { stripProtocol } from "@/lib/domain";
 
-export const QUARTERS: Quarter[] = ["Q1 2026", "Q2 2026", "Q3 2026", "Q4 2026"];
-
 export const STATUS_META: Record<
   FeatureStatus,
   { label: string; emoji: string; color: string; soft: string; text: string }
