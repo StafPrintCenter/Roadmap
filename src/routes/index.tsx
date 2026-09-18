@@ -10,7 +10,7 @@ import { useSubmissions } from "@/hooks/useSubmissions";
 import { cn } from "@/lib/utils";
 import { SITE } from "@/data/site";
 
-const PAGE_TITLE = `SPC Roadmap | ${SITE.name}`;
+const PAGE_TITLE = `${SITE.tool} - La plateforme publique de transparence et de planification de l'écosystème ${SITE.name}`;
 const PAGE_DESC = `Suivi public des développements, jalons et versions de l'écosystème ${SITE.name}.`;
 
 export const Route = createFileRoute("/")({
