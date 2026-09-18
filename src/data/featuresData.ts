@@ -1,18 +1,6 @@
 import { SITE, SITE_LINK } from "@/data/site";
 import { stripProtocol } from "@/lib/domain";
 
-export const SUBDOMAIN_URL_MAP = {
-  [stripProtocol(SITE_LINK.landingUrl)]: SITE_LINK.landingUrl,
-  [stripProtocol(SITE_LINK.docsUrl)]: SITE_LINK.docsUrl,
-  [stripProtocol(SITE_LINK.aiUrl)]: SITE_LINK.aiUrl,
-  [stripProtocol(SITE_LINK.arcadeUrl)]: SITE_LINK.arcadeUrl,
-  [stripProtocol(SITE_LINK.shortUrl)]: SITE_LINK.shortUrl,
-  [stripProtocol(SITE_LINK.studentUrl)]: SITE_LINK.studentUrl,
-  [stripProtocol(SITE_LINK.instructorUrl)]: SITE_LINK.instructorUrl,
-} as const;
-
-export type FeatureStatus = "under-consideration" | "in-progress" | "in-beta" | "completed";
-
 export type FeatureCategory =
   | "Impression & PAO"
   | "Formations"
