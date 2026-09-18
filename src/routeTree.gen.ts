@@ -14,7 +14,7 @@ import { Route as CalendarRouteImport } from './routes/calendar'
 import { Route as ChangelogRouteImport } from './routes/changelog'
 import { Route as StatusRouteImport } from './routes/status'
 import { Route as SubmitRouteImport } from './routes/submit'
-import { Route as FeaturesIndexRouteImport } from './routes/features.index'
+import { Route as FeaturesIndexRouteImport } from './routes/features/index'
 import { Route as FeaturesFeatureIdRouteImport } from './routes/features/$featureId'
 
 const IndexRoute = IndexRouteImport.update({
