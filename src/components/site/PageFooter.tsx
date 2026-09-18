@@ -56,7 +56,7 @@ export function PageFooter() {
       </div>
       <div className="border-t border-border">
         <p className="mx-auto max-w-7xl px-4 py-5 font-mono text-xs text-muted-foreground sm:px-6">
-          © {new Date().getFullYear()} {SITE.tool} - roadmap.stafprint.comsssssssssss
+          © {new Date().getFullYear()} {SITE.tool} - roadmap.stafprint.com
         </p>
       </div>
     </footer>
