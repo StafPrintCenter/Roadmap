@@ -1,24 +1,6 @@
-import { FeatureStatus, FeatureCategory, Quarter, Subdomain, RoadmapFeature } from "./types";
-import { SITE, SITE_LINK } from "@/data/site";
+import { FeatureStatus, FeatureCategory, Quarter, RoadmapFeature } from "./types";
+import { SITE_LINK } from "@/data/site";
 import { stripProtocol } from "@/lib/domain";
-
-const SUBDOMAIN_URL_MAP = {
-  [stripProtocol(SITE_LINK.landingUrl)]: SITE_LINK.landingUrl,
-  [stripProtocol(SITE_LINK.docsUrl)]: SITE_LINK.docsUrl,
-  [stripProtocol(SITE_LINK.aiUrl)]: SITE_LINK.aiUrl,
-  [stripProtocol(SITE_LINK.arcadeUrl)]: SITE_LINK.arcadeUrl,
-  [stripProtocol(SITE_LINK.shortUrl)]: SITE_LINK.shortUrl,
-  [stripProtocol(SITE_LINK.studentUrl)]: SITE_LINK.studentUrl,
-  [stripProtocol(SITE_LINK.instructorUrl)]: SITE_LINK.instructorUrl,
-} as const;
-
-export const CATEGORIES: FeatureCategory[] = [
-  "Impression & PAO",
-  "Formations",
-  "IA & Outils",
-  "Gamification",
-  "Infrastructure",
-];
 
 export const QUARTERS: Quarter[] = ["Q1 2026", "Q2 2026", "Q3 2026", "Q4 2026"];
 
