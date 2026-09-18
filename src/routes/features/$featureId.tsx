@@ -12,7 +12,7 @@ import { SITE } from "@/data/site";
 
 export const Route = createFileRoute("/features/$featureId")({
   loader: ({ params }) => {
-    const feature = baseFeatures.find((f) => f.id === params.featureId);
+    const feature = roadmapFeatures.find((f) => f.id === params.featureId);
     // Les propositions utilisateur vivent côté client : on ne 404 que si l'id
     // ne ressemble pas à une soumission locale.
     if (!feature && !params.featureId.startsWith("usr-")) throw notFound();
