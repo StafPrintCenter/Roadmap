@@ -4,7 +4,8 @@ import { CalendarDays, ChevronLeft, ChevronRight, CornerDownRight, Flag, PartyPo
 import { RoadmapShell } from "@/components/site";
 import { StatusBadge, SubdomainTag } from "@/components/roadmap/FeatureBits";
 import { milestones, type Milestone, } from "@/data/featuresData";
-import { type RoadmapFeature, type Quarter, features } from "@/data";
+import { type Quarter, features } from "@/data";
+import type { RoadmapFeature } from "@/data/types";
 import { SUBDOMAINS, QUARTERS } from "@/data/utils";
 import { cn } from "@/lib/utils";
 import { SITE } from "@/data/site";
