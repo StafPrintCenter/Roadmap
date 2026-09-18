@@ -1,7 +1,9 @@
 import { SITE, SITE_LINK } from "@/data/site";
 import { stripProtocol } from "@/lib/domain";
 
-export const SUBDOMAIN_URL_MAP = {
+type Subdomain = string;
+
+const SUBDOMAIN_URL_MAP = {
   [stripProtocol(SITE_LINK.landingUrl)]: SITE_LINK.landingUrl,
   [stripProtocol(SITE_LINK.docsUrl)]: SITE_LINK.docsUrl,
   [stripProtocol(SITE_LINK.aiUrl)]: SITE_LINK.aiUrl,
