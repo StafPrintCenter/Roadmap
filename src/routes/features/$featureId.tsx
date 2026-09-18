@@ -1,7 +1,7 @@
 import { createFileRoute, Link, notFound } from "@tanstack/react-router";
 import { useMemo, useState } from "react";
 import { ArrowLeft, MessageSquare, Send } from "lucide-react";
-import { RoadmapShell } from "@/components/RoadmapShell";
+import { RoadmapShell } from "@/components/site";
 import { ProgressBar, StatusBadge, SubdomainTag, VoteButton } from "@/components/roadmap/FeatureBits";
 import { comments as mockComments, features as baseFeatures, updatesTimeline, type RoadmapFeature } from "@/data/featuresData";
 import { useUpvotes } from "@/hooks/useUpvotes";
