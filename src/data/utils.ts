@@ -22,7 +22,19 @@ export const CATEGORIES: FeatureCategory[] = [
   "Infrastructure",
 ];
 
-export const QUARTERS: Quarter[] = ["Q1 2026", "Q2 2026", "Q3 2026", "Q4 2026"];
+export const STATUS_ORDER: FeatureStatus[] = [
+  "under-consideration",
+  "in-progress",
+  "in-beta",
+  "completed",
+];
+
+export const QUARTERS: Quarter[] = [
+  "Q1 2026",
+  "Q2 2026",
+  "Q3 2026",
+  "Q4 2026"
+];
 
 export const STATUS_META: Record<
   FeatureStatus,
@@ -57,10 +69,3 @@ export const STATUS_META: Record<
     text: "text-done",
   },
 };
-
-export const STATUS_ORDER: FeatureStatus[] = [
-  "under-consideration",
-  "in-progress",
-  "in-beta",
-  "completed",
-];
