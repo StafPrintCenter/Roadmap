@@ -5,10 +5,8 @@ import { toast } from "sonner";
 import { RoadmapShell } from "@/components/site";
 import { StatusBadge, SubdomainTag } from "@/components/roadmap/FeatureBits";
 import { CATEGORIES, } from "@/data/featuresData";
-import {
-  type FeatureCategory, type Quarter, type Subdomain,
-  QUARTERS, SUBDOMAINS,
-} from "@/data";
+import { type FeatureCategory, type Quarter, type Subdomain, QUARTERS } from "@/data";
+import { SUBDOMAINS } from "@/data/utils";
 import { useSubmissions } from "@/hooks/useSubmissions";
 import { SITE } from "@/data/site";
 
