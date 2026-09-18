@@ -1,47 +1,6 @@
-import { FeatureStatus, FeatureCategory, Quarter, RoadmapFeature } from "./types";
+import { FeatureStatus, RoadmapFeature } from "./types";
 import { SITE_LINK } from "@/data/site";
 import { stripProtocol } from "@/lib/domain";
-
-export const STATUS_META: Record<
-  FeatureStatus,
-  { label: string; emoji: string; color: string; soft: string; text: string }
-> = {
-  "under-consideration": {
-    label: "Sous Étude",
-    emoji: "💡",
-    color: "bg-study",
-    soft: "bg-study-soft",
-    text: "text-study",
-  },
-  "in-progress": {
-    label: "En Développement",
-    emoji: "🛠️",
-    color: "bg-dev",
-    soft: "bg-dev-soft",
-    text: "text-dev",
-  },
-  "in-beta": {
-    label: "En Phase Bêta",
-    emoji: "🧪",
-    color: "bg-beta",
-    soft: "bg-beta-soft",
-    text: "text-beta",
-  },
-  completed: {
-    label: "Déployé",
-    emoji: "✅",
-    color: "bg-done",
-    soft: "bg-done-soft",
-    text: "text-done",
-  },
-};
-
-export const STATUS_ORDER: FeatureStatus[] = [
-  "under-consideration",
-  "in-progress",
-  "in-beta",
-  "completed",
-];
 
 export const features: RoadmapFeature[] = [
   {
