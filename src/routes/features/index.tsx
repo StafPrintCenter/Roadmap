@@ -3,7 +3,7 @@ import { useMemo, useState } from "react";
 import { Activity, ArrowUpRight, Gauge, ThumbsUp, Timer } from "lucide-react";
 import { RoadmapShell, Pagination, usePageSlice } from "@/components/site";
 import { ProgressBar, StatusBadge, SubdomainTag } from "@/components/roadmap/FeatureBits";
-import { features as baseFeatures } from "@/data";
+import { features as baseFeatures } from "@/data/featureList";
 import { CATEGORIES, SUBDOMAINS, STATUS_META, STATUS_ORDER } from "@/data/utils";
 import { useUpvotes } from "@/hooks/useUpvotes";
 import { useSubmissions } from "@/hooks/useSubmissions";
