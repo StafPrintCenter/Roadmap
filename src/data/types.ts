@@ -31,3 +31,10 @@ export interface Milestone {
   subdomain: Subdomain;
   type: "beta" | "release" | "workshop";
 }
+
+export interface ChangelogEntry {
+  version: string;
+  date: string;
+  title: string;
+  items: { type: "new" | "improved" | "fixed"; text: string }[];
+}
