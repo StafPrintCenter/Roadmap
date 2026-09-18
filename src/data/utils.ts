@@ -1,5 +1,5 @@
 import { FeatureStatus, FeatureCategory, Quarter, Subdomain, RoadmapFeature } from "./types";
-import { SITE, SITE_LINK } from "@/data/site";
+import { SITE_LINK } from "@/data/site";
 import { stripProtocol } from "@/lib/domain";
 
 const SUBDOMAIN_URL_MAP = {
