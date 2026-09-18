@@ -57,3 +57,9 @@ export const STATUS_META: Record<
     color: "bg-done", soft: "bg-done-soft", text: "text-done",
   },
 };
+
+export const updatesTimeline = [
+  { date: "2026-02-09", text: "Périmètre validé avec l'équipe atelier." },
+  { date: "2026-01-27", text: "Maquettes UI finalisées et revues." },
+  { date: "2026-01-12", text: "Étude de faisabilité technique terminée." },
+];
