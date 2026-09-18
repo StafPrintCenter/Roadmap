@@ -8,7 +8,10 @@ import { SpcDeskLogo } from "@/components/site";
 export function PageHeader() {
   const pathname = useRouterState({ select: (s) => s.location.pathname });
   const [open, setOpen] = useState(false);
-  const meta = PAGE_META[pathname]
+  const meta = PAGE_META[pathname] ?? {
+    title: "Détail de la fonctionnalité",
+    subtitle: "Suivi détaillé, votes et échanges autour de cette évolution.",
+  };
 
   return (
     <header className="fixed inset-x-0 top-0 z-50 border-b border-border bg-background/85 backdrop-blur-xl">
