@@ -1,8 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useMemo, useState } from "react";
 import { Columns3, LayoutGrid, List, Sparkles } from "lucide-react";
-import { RoadmapShell } from "@/components/site";
-import { Pagination, usePageSlice } from "@/components/Pagination";
+import { RoadmapShell, Pagination, usePageSlice } from "@/components/site";
 import { FeatureCard, StatusBadge } from "@/components/roadmap/FeatureBits";
 import { STATUS_META, STATUS_ORDER, SUBDOMAINS, features as baseFeatures, type FeatureStatus } from "@/data/featuresData";
 import { useUpvotes } from "@/hooks/useUpvotes";
@@ -149,7 +148,7 @@ function Index() {
                 "inline-flex items-center gap-1.5 rounded-lg px-3 py-2 text-xs font-semibold transition-colors",
                 view === v.id
                   ? "bg-primary text-primary-foreground"
-                  : "text-muted-foreground hover:text-foreground",
+                  : "text-muted-foreground hover:text-foreground cursor-pointer",
               )}
             >
               <v.icon className="size-3.5" />
