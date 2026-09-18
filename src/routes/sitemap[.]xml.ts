@@ -45,7 +45,7 @@ export const Route = createFileRoute("/sitemap.xml")({
           { path: "/submit", lastmod: TODAY, changefreq: "monthly", priority: "0.7" },
         ];
 
-        // Fonctionnalités
+        // 3. Entrées dynamiques - Features / Roadmap
         for (const f of roadmapFeatures) {
           entries.push({
             path: `/features/${f.id}`,
