@@ -1,5 +1,5 @@
 import { Link } from "@tanstack/react-router";
-import { SUBDOMAINS } from "@/data";
+import { SUBDOMAINS } from "@/data/utils";
 import { SITE } from "@/data/site";
 
 export function PageFooter() {
