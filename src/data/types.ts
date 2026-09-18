@@ -32,3 +32,19 @@ export interface Milestone {
   type: "beta" | "release" | "workshop";
 }
 
+export interface ChangelogEntry {
+  version: string;
+  date: string;
+  title: string;
+  items: { type: "new" | "improved" | "fixed"; text: string }[];
+}
+
+
+export interface ServiceStatus {
+  subdomain: Subdomain;
+  label: string;
+  uptime: number;
+  state: "operational" | "degraded" | "maintenance";
+  responseMs: number;
+  history: number[];
+}
