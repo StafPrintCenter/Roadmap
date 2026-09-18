@@ -3,7 +3,7 @@ import { useMemo, useState } from "react";
 import { CalendarDays, ChevronLeft, ChevronRight, CornerDownRight, Flag, PartyPopper, Rocket } from "lucide-react";
 import { RoadmapShell } from "@/components/site";
 import { StatusBadge, SubdomainTag } from "@/components/roadmap/FeatureBits";
-import { features } from "@/data/features";
+import { roadmapFeatures } from "@/data/features";
 import { milestones } from "@/data/milestone";
 import type { RoadmapFeature, Quarter, Milestone } from "@/data/types";
 import { SUBDOMAINS, QUARTERS } from "@/data/utils";
@@ -66,7 +66,7 @@ function CalendarPage() {
   const [subdomain, setSubdomain] = useState<string>("all");
 
   const visibleFeatures = useMemo(
-    () => features.filter((f) => subdomain === "all" || f.subdomain === subdomain),
+    () => roadmapFeatures.filter((f) => subdomain === "all" || f.subdomain === subdomain),
     [subdomain],
   );
   const visibleMilestones = useMemo(
@@ -149,13 +149,13 @@ function CalendarPage() {
         <select
           value=""
           onChange={(e) => {
-            const f = features.find((x) => x.id === e.target.value);
+            const f = roadmapFeatures.find((x) => x.id === e.target.value);
             if (f) goToDate(f.targetReleaseDate.slice(0, 10));
           }}
           className="min-w-0 flex-1 rounded-xl border border-border bg-background px-3 py-2 text-xs"
         >
           <option value="">Aller à une fonctionnalité…</option>
-          {features.map((f) => (
+          {roadmapFeatures.map((f) => (
             <option key={f.id} value={f.id}>
               {new Date(f.targetReleaseDate).toLocaleDateString("fr-FR")} - {f.title}
             </option>
