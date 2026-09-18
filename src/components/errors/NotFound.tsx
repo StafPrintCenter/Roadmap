@@ -61,16 +61,6 @@ export function NotFoundComponent() {
                 "Le travail d'impression n'a pas pu être finalisé. La page demandée a été retirée du plateau de tirage."
               </p>
             </div>
-
-            {/* Code-barres simulé en CSS/Texte */}
-            <div className="py-4 text-center">
-              <div className="font-mono text-2xl tracking-[0.3em] font-black opacity-80 select-all">
-                |||| | |||||
-              </div>
-              <span className="text-[10px] text-muted-foreground tracking-widest block mt-1">
-                *ERR-404-STAF-PRINT*
-              </span>
-            </div>
           </div>
 
           {/* Boutons d'actions intégrés au ticket */}
