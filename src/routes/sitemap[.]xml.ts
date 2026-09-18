@@ -1,6 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import type { } from "@tanstack/react-start";
-import { GAMES } from "@/lib/arcade/data";
+// import { GAMES } from "@/lib/arcade/data";
 
 // Date du jour pour les entités dépourvues de date ISO
 const TODAY = new Date().toISOString().split("T")[0];
@@ -35,15 +35,15 @@ export const Route = createFileRoute("/sitemap.xml")({
           { path: "/", lastmod: TODAY, changefreq: "weekly", priority: "1.0" },
         ];
 
-        // 3. Ajout des jeux dynamiques
-        for (const game of GAMES) {
-          entries.push({
-            path: `/play/${game.id}`,
-            lastmod: TODAY,
-            changefreq: "monthly",
-            priority: "0.8",
-          });
-        }
+        // // 3. Ajout des jeux dynamiques
+        // for (const game of GAMES) {
+        //   entries.push({
+        //     path: `/play/${game.id}`,
+        //     lastmod: TODAY,
+        //     changefreq: "monthly",
+        //     priority: "0.8",
+        //   });
+        // }
 
         // 4. Génération XML
         const urls = entries.map((e) => {
