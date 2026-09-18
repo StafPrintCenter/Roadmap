@@ -1,8 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { useState } from "react";
 import { Bug, Rocket, Zap } from "lucide-react";
-import { RoadmapShell } from "@/components/site";
-import { Pagination, usePageSlice } from "@/components/Pagination";
+import { RoadmapShell, Pagination, usePageSlice } from "@/components/site";
 import { changelog } from "@/data/featuresData";
 import { SITE } from "@/data/site";
 
