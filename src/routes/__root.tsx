@@ -7,7 +7,7 @@ import { SITE, SITE_LINK } from "@/data/site";
 import logo from "@/assets/logos.json";
 import { NotFoundComponent, ErrorComponent } from "@/components/errors";
 
-const PAGE_TITLE = `${SITE.tool} - Suivi public des développements | ${SITE.name}`;
+const PAGE_TITLE = `${SITE.tool} - La plateforme publique de transparence et de planification de l'écosystème ${SITE.name}`;
 const PAGE_DESC = `Suivi public des développements, jalons et versions de l'écosystème ${SITE.name}.`;
 
 export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()({
