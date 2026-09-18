@@ -2,7 +2,7 @@ import { createFileRoute, useNavigate } from "@tanstack/react-router";
 import { useState } from "react";
 import { Lightbulb, Send } from "lucide-react";
 import { toast } from "sonner";
-import { RoadmapShell } from "@/components/RoadmapShell";
+import { RoadmapShell } from "@/components/site";
 import { StatusBadge, SubdomainTag } from "@/components/roadmap/FeatureBits";
 import { CATEGORIES, QUARTERS, SUBDOMAINS, type FeatureCategory, type Quarter, type Subdomain } from "@/data/featuresData";
 import { useSubmissions } from "@/hooks/useSubmissions";
@@ -80,7 +80,7 @@ function SubmitPage() {
                 type="button"
                 onClick={() => setKind(k.id)}
                 aria-pressed={kind === k.id}
-                className={`rounded - xl px - 4 py - 2 text - sm font - semibold transition - colors ${kind === k.id ? "bg-primary text-primary-foreground" : "bg-secondary"
+                className={`rounded-xl px-4 py-2 text-sm font-semibold transition-colors ${kind === k.id ? "bg-primary text-primary-foreground" : "bg-secondary"
                   }`}
               >
                 {k.label}
