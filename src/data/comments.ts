@@ -1,4 +1,4 @@
-export const comments: Record<string, { author: string; role: string; date: string; text: string }[]> = {
+export const mockComments: Record<string, { author: string; role: string; date: string; text: string }[]> = {
   default: [
     {
       author: "Aïcha K.",
