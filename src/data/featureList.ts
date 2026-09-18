@@ -13,10 +13,6 @@ const SUBDOMAIN_URL_MAP = {
   [stripProtocol(SITE_LINK.instructorUrl)]: SITE_LINK.instructorUrl,
 } as const;
 
-export type SubdomainKey = keyof typeof SUBDOMAIN_URL_MAP;
-
-export type Subdomain = string;
-
 export type FeatureStatus = "under-consideration" | "in-progress" | "in-beta" | "completed";
 
 export type FeatureCategory =
