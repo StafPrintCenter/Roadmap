@@ -1,12 +1,6 @@
+import { ChangelogEntry } from "./types";
 import { SITE, SITE_LINK } from "@/data/site";
 import { stripProtocol } from "@/lib/domain";
-
-interface ChangelogEntry {
-  version: string;
-  date: string;
-  title: string;
-  items: { type: "new" | "improved" | "fixed"; text: string }[];
-}
 
 export const changelog: ChangelogEntry[] = [
   {
