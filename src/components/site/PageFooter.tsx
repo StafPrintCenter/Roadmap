@@ -1,63 +1,38 @@
-import { Link } from "@tanstack/react-router";
-import { SUBDOMAINS } from "@/data/utils";
-import { SITE } from "@/data/site";
+import { SITE, SITE_LINK } from "@/data/site";
 
 export function PageFooter() {
   return (
-    <footer className="mt-16 border-t border-border bg-surface/60">
-      <div className="mx-auto grid max-w-7xl gap-8 px-4 py-12 sm:px-6 md:grid-cols-3">
-        <div>
-          <div className="flex items-center gap-2.5">
-            <span className="grid size-9 place-items-center rounded-xl bg-primary font-display text-sm font-bold text-primary-foreground">
-              SPC
-            </span>
-            <span className="font-display text-sm font-bold">SPC Roadmap</span>
-          </div>
-          <p className="mt-3 max-w-xs text-sm text-muted-foreground">
-            La plateforme publique de transparence et de planification de l'écosystème {SITE.name}.
-          </p>
-        </div>
+    <footer className="border-t border-border/70 bg-card/40">
+      <div className="mx-auto flex min-h-16 w-full max-w-6xl flex-col gap-3 px-6 py-4 sm:flex-row sm:items-center sm:justify-between sm:py-3">
+        {/* Copyright */}
+        <p className="text-center text-xs text-muted-foreground sm:text-left">
+          © {new Date().getFullYear()} {SITE.tool} · Tous droits réservés.
+          <span className="mx-1.5 hidden text-muted-foreground/50 sm:inline">|</span>
 
-        <div>
-          <h2 className="text-xs font-semibold uppercase tracking-widest text-muted-foreground">
-            Navigation
-          </h2>
-          <ul className="mt-4 space-y-2 text-sm">
-            {[
-              { to: "/", label: "Explorateur" },
-              { to: "/calendar", label: "Calendrier" },
-              { to: "/features", label: "Catalogue" },
-              { to: "/changelog", label: "Changelog" },
-              { to: "/submit", label: "Proposer une idée" },
-              { to: "/status", label: "État des services" },
-            ].map((l) => (
-              <li key={l.to}>
-                <Link
-                  to={l.to}
-                  className="text-muted-foreground transition-colors hover:text-primary"
-                >
-                  {l.label}
-                </Link>
-              </li>
-            ))}
-          </ul>
-        </div>
-
-        <div>
-          <h2 className="text-xs font-semibold uppercase tracking-widest text-muted-foreground">
-            Écosystème
-          </h2>
-          <ul className="mt-4 grid gap-2 font-mono text-xs text-muted-foreground">
-            {SUBDOMAINS.map((s) => (
-              <li key={s}>{s}</li>
-            ))}
-          </ul>
-        </div>
-      </div>
-      <div className="border-t border-border">
-        <p className="mx-auto max-w-7xl px-4 py-5 font-mono text-xs text-muted-foreground sm:px-6">
-          © {new Date().getFullYear()} {SITE.tool} - roadmap.stafprint.com
+          <a
+            href={SITE_LINK.landingUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="mt-1 block font-medium underline underline-offset-4 transition-colors hover:text-primary sm:mt-0 sm:inline"
+          >
+            {SITE.name}
+          </a>
         </p>
+
+        {/* Liens */}
+        <nav
+          aria-label="Liens légaux"
+          className="flex flex-wrap items-center justify-center gap-x-3 gap-y-1 text-xs text-muted-foreground sm:justify-end"
+        >
+          <a
+            href={`${SITE_LINK.docsUrl}`}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="underline underline-offset-4 transition-colors hover:text-primary"
+          >
+            Lire la Documentation
+          </a>
+        </nav>
       </div>
     </footer>
   );
