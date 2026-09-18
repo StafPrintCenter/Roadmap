@@ -12,8 +12,6 @@ const SUBDOMAIN_URL_MAP = {
   [stripProtocol(SITE_LINK.instructorUrl)]: SITE_LINK.instructorUrl,
 } as const;
 
-export const SUBDOMAINS: Subdomain[] = Object.keys(SUBDOMAIN_URL_MAP);
-
 export const CATEGORIES: FeatureCategory[] = [
   "Impression & PAO",
   "Formations",
