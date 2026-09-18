@@ -1,7 +1,6 @@
 import { SITE, SITE_LINK } from "@/data/site";
 import { stripProtocol } from "@/lib/domain";
 
-// Dynamic Subdomain Resolution strictly derived from SITE_LINK
 export const SUBDOMAIN_URL_MAP = {
   [stripProtocol(SITE_LINK.landingUrl)]: SITE_LINK.landingUrl,
   [stripProtocol(SITE_LINK.docsUrl)]: SITE_LINK.docsUrl,
