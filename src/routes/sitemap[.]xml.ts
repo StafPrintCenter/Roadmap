@@ -1,6 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import type { } from "@tanstack/react-start";
-// import { GAMES } from "@/lib/arcade/data";
+import { features } from "@/data";
+import { SUBDOMAINS } from "@/data/utils";
 
 // Date du jour pour les entités dépourvues de date ISO
 const TODAY = new Date().toISOString().split("T")[0];
@@ -49,12 +50,16 @@ export const Route = createFileRoute("/sitemap.xml")({
             priority: f.status === "in-progress" || f.status === "in-beta" ? "0.9" : "0.6",
           });
         }
-        //     path: `/play/${game.id}`,
-        //     lastmod: TODAY,
-        //     changefreq: "monthly",
-        //     priority: "0.8",
-        //   });
-        // }
+
+        // 3. Inclusion optionnelle des sous-domaines / filtres principaux
+        SUBDOMAINS.forEach((subdomain) => {
+          entries.push({
+            path: `/roadmap?subdomain=${encodeURIComponent(subdomain)}`,
+            lastmod: TODAY,
+            changefreq: "weekly",
+            priority: "0.5",
+          });
+        });
 
         // 4. Génération XML
         const urls = entries.map((e) => {
