@@ -1,6 +1,7 @@
 import { Link } from "@tanstack/react-router";
 import { ArrowLeft, Home, Printer, AlertCircle } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import { SITE } from "@/data/site";
 
 export function NotFoundComponent() {
   return (
@@ -11,7 +12,7 @@ export function NotFoundComponent() {
       {/* Header minimaliste */}
       <header className="relative z-10 mx-auto flex w-full max-w-md items-center justify-between text-xs text-muted-foreground pb-4">
         <span className="flex items-center gap-2 font-bold text-foreground">
-          <Printer size={16} className="text-primary" /> STAF PRINT CENTER
+          <Printer size={16} className="text-primary" /> {SITE.name}
         </span>
         <span className="rounded bg-destructive/10 px-2 py-0.5 text-[10px] font-bold text-destructive">
           JOB_CANCELLED
@@ -30,7 +31,7 @@ export function NotFoundComponent() {
           {/* En-tête Ticket */}
           <div className="text-center border-b-2 border-dashed border-border pb-6">
             <h1 className="font-extrabold text-2xl tracking-wider uppercase text-foreground">
-              STAF PRINT CENTER
+              {SITE.name}
             </h1>
             <p className="text-[11px] text-muted-foreground mt-1">
               Impression Offset & Digital • Web • Training
@@ -89,7 +90,7 @@ export function NotFoundComponent() {
 
       {/* Footer minimaliste */}
       <footer className="relative z-10 mx-auto text-center text-[10px] text-muted-foreground pt-4">
-        STAF PRINT CENTER © {new Date().getFullYear()} — TOUS DROITS RÉSERVÉS
+        {SITE.tool} © {new Date().getFullYear()} — TOUS DROITS RÉSERVÉS
       </footer>
     </div>
   );
