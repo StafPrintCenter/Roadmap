@@ -32,6 +32,9 @@ export const Route = createFileRoute("/sitemap.xml")({
         // 1. Récupération dynamique de l'origine depuis la requête du serveur
         const origin = new URL(request.url).origin;
 
+        // Extraction de la date la plus récente du changelog pour les métadonnées statiques
+        const latestChangelogDate = changelog.length > 0 ? formatDate(changelog[0].date) : TODAY;
+
         // 2. Pages statiques de base
         const entries: SitemapEntry[] = [
           { path: "/", lastmod: TODAY, changefreq: "weekly", priority: "1.0" },
