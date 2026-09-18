@@ -46,7 +46,7 @@ export function Pagination({
         aria-label="Page précédente"
         className="grid size-9 place-items-center rounded-xl border border-border bg-card text-muted-foreground transition-colors hover:bg-secondary hover:text-foreground disabled:opacity-40"
       >
-        <ChevronLeft className="size-4" />
+        <ChevronLeft className="size-12" />
       </button>
 
       {pages.map((p, i) =>
