@@ -41,31 +41,19 @@ export const STATUS_META: Record<
   { label: string; emoji: string; color: string; soft: string; text: string }
 > = {
   "under-consideration": {
-    label: "Sous Étude",
-    emoji: "💡",
-    color: "bg-study",
-    soft: "bg-study-soft",
-    text: "text-study",
+    label: "Sous Étude", emoji: "💡",
+    color: "bg-study", soft: "bg-study-soft", text: "text-study",
   },
   "in-progress": {
-    label: "En Développement",
-    emoji: "🛠️",
-    color: "bg-dev",
-    soft: "bg-dev-soft",
-    text: "text-dev",
+    label: "En Développement", emoji: "🛠️",
+    color: "bg-dev", soft: "bg-dev-soft", text: "text-dev",
   },
   "in-beta": {
-    label: "En Phase Bêta",
-    emoji: "🧪",
-    color: "bg-beta",
-    soft: "bg-beta-soft",
-    text: "text-beta",
+    label: "En Phase Bêta", emoji: "🧪",
+    color: "bg-beta", soft: "bg-beta-soft", text: "text-beta",
   },
   completed: {
-    label: "Déployé",
-    emoji: "✅",
-    color: "bg-done",
-    soft: "bg-done-soft",
-    text: "text-done",
+    label: "Déployé", emoji: "✅",
+    color: "bg-done", soft: "bg-done-soft", text: "text-done",
   },
 };
