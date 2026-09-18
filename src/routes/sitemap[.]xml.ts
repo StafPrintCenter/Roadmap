@@ -1,6 +1,8 @@
 import { createFileRoute } from "@tanstack/react-router";
 import type { } from "@tanstack/react-start";
 import { roadmapFeatures } from "@/data/features";
+import { changelog } from "@/data/changelog";
+import { milestones } from "@/data/milestone";
 
 // Date du jour pour les entités dépourvues de date ISO
 const TODAY = new Date().toISOString().split("T")[0];
