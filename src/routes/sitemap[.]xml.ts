@@ -42,7 +42,15 @@ export const Route = createFileRoute("/sitemap.xml")({
 
         // // 3. Ajout des jeux dynamiques
         // for (const game of GAMES) {
-        //   entries.push({
+        // Support articles
+        for (const article of supportArticles) {
+          entries.push({
+            path: `/support/${article.category}/${article.slug}`,
+            lastmod: TODAY,
+            changefreq: "monthly",
+            priority: "0.7",
+          });
+        }
         //     path: `/play/${game.id}`,
         //     lastmod: TODAY,
         //     changefreq: "monthly",
