@@ -40,7 +40,6 @@ export const Route = createFileRoute("/sitemap.xml")({
           { path: "/submit", lastmod: TODAY, changefreq: "monthly", priority: "0.7" },
         ];
 
-        // // 3. Ajout des jeux dynamiques
         // Fonctionnalités
         for (const f of features) {
           entries.push({
