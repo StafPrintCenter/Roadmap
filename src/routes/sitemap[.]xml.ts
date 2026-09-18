@@ -45,7 +45,7 @@ export const Route = createFileRoute("/sitemap.xml")({
         // Support articles
         for (const f of features) {
           entries.push({
-            path: `/support/${article.category}/${article.slug}`,
+            path: `/features/${f.id}`,
             lastmod: TODAY,
             changefreq: "monthly",
             priority: "0.7",
