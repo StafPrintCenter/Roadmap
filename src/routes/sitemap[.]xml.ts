@@ -45,8 +45,8 @@ export const Route = createFileRoute("/sitemap.xml")({
           entries.push({
             path: `/features/${f.id}`,
             lastmod: TODAY,
-            changefreq: "weekly",
-            priority: "0.7",
+            changefreq: f.status === "completed" ? "monthly" : "weekly",
+            priority: f.status === "in-progress" || f.status === "in-beta" ? "0.9" : "0.6",
           });
         }
         //     path: `/play/${game.id}`,
