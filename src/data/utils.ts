@@ -1,4 +1,4 @@
-import { FeatureStatus, FeatureCategory, Quarter, Subdomain } from "./types";
+import type { FeatureStatus, FeatureCategory, Quarter, Subdomain } from "./types";
 import { SITE_LINK } from "@/data/site";
 import { stripProtocol } from "@/lib/domain";
 
