@@ -1,4 +1,5 @@
-import { SITE } from "@/data/site";
+import { SITE, SITE_LINK } from "@/data/site";
+import { stripProtocol } from "@/lib/domain";
 
 export type Subdomain =
   | "stafprint.com"
