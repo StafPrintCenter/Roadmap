@@ -49,7 +49,7 @@ export const Route = createFileRoute("/sitemap.xml")({
         for (const f of roadmapFeatures) {
           entries.push({
             path: `/features/${f.id}`,
-            lastmod: TODAY,
+            lastmod: formatDate(f.targetReleaseDate),
             changefreq: f.status === "completed" ? "monthly" : "weekly",
             priority: f.status === "in-progress" || f.status === "in-beta" ? "0.9" : "0.6",
           });
