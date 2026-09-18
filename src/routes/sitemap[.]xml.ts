@@ -1,6 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import type { } from "@tanstack/react-start";
-import { features } from "@/data/features";
+import { roadmapFeatures } from "@/data/features";
 
 // Date du jour pour les entités dépourvues de date ISO
 const TODAY = new Date().toISOString().split("T")[0];
@@ -41,7 +41,7 @@ export const Route = createFileRoute("/sitemap.xml")({
         ];
 
         // Fonctionnalités
-        for (const f of features) {
+        for (const f of roadmapFeatures) {
           entries.push({
             path: `/features/${f.id}`,
             lastmod: TODAY,
