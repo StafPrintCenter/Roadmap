@@ -11,10 +11,10 @@ export function PageFooter() {
             <span className="grid size-9 place-items-center rounded-xl bg-primary font-display text-sm font-bold text-primary-foreground">
               SPC
             </span>
-            <span className="font-display text-sm font-bold">SPC Roadmap</span>
+            <span className="font-display text-sm font-bold">SPC Rosssssssssssssssadmap</span>
           </div>
           <p className="mt-3 max-w-xs text-sm text-muted-foreground">
-            La plateforme publique de transparence et de planification de l'écosystème {SITE.name}.
+            La plateforme publiquessssssssss de transparence et de planification de l'écosystème {SITE.name}.
           </p>
         </div>
 
