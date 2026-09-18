@@ -2,7 +2,7 @@ import type { RoadmapFeature } from "./types";
 import { SITE_LINK } from "@/data/site";
 import { stripProtocol } from "@/lib/domain";
 
-export const features: RoadmapFeature[] = [
+export const roadmapFeatures: RoadmapFeature[] = [
   {
     id: "spc-001",
     title: "Devis d'impression instantané",
