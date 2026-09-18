@@ -2,6 +2,7 @@ import { Link } from "@tanstack/react-router";
 import { ArrowLeft, Home, Printer, AlertCircle } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { SITE } from "@/data/site";
+import { SpcMobLogo } from "@/components/site";
 
 export function NotFoundComponent() {
   return (
@@ -12,7 +13,7 @@ export function NotFoundComponent() {
       {/* Header minimaliste */}
       <header className="relative z-10 mx-auto flex w-full max-w-md items-center justify-between text-xs text-muted-foreground pb-4">
         <span className="flex items-center gap-2 font-bold text-foreground">
-          <Printer size={16} className="text-primary" /> {SITE.name}
+          <SpcMobLogo className="mx-auto h-6 w-auto" /> {SITE.name}
         </span>
         <span className="rounded bg-destructive/10 px-2 py-0.5 text-[10px] font-bold text-destructive">
           JOB_CANCELLED
