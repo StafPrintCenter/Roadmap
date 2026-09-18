@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useState } from "react";
-import type { RoadmapFeature } from "@/data";
+import type { RoadmapFeature } from "@/data/types";
 
 const KEY = "spc-submissions";
 
