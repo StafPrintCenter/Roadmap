@@ -91,7 +91,7 @@ export function NotFoundComponent() {
 
       {/* Footer minimaliste */}
       <footer className="relative z-10 mx-auto text-center text-[10px] text-muted-foreground pt-4">
-        {SITE.tool} © {new Date().getFullYear()} — TOUS DROITS RÉSERVÉS
+        {SITE.tool} © {new Date().getFullYear()} - TOUS DROITS RÉSERVÉS
       </footer>
     </div>
   );
