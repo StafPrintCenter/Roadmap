@@ -167,7 +167,7 @@ function ComparePage() {
                         <ArrowUpRight className="mt-0.5 size-3 shrink-0 text-muted-foreground" />
                       </Link>
                     ) : (
-                      <span className="text-xs text-muted-foreground">—</span>
+                      <span className="text-xs text-muted-foreground">-</span>
                     )}
                   </Cell>
                 ))}
