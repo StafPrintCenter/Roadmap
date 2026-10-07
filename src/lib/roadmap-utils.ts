@@ -61,7 +61,7 @@ export function buildICS(
   const push = (uid: string, date: string, title: string, description: string) => {
     lines.push(
       "BEGIN:VEVENT",
-      `UID:${uid}@roadmap.stafprint.com`,
+      `UID:${uid}@${stripProtocol(SITE_LINK.roadmapUrl)}`,
       `DTSTAMP:${stamp}`,
       `DTSTART;VALUE=DATE:${icsDate(date)}`,
       `DTEND;VALUE=DATE:${nextDay(date)}`,
