@@ -1,5 +1,5 @@
 import type { ReactNode } from "react";
-import { PageHeader, PageFooter, CookieConsent } from ".";
+import { PageHeader, PageFooter, CommandPalette, CookieConsent } from ".";
 
 export function RoadmapShell({ children }: { children: ReactNode }) {
   return (
