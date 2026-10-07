@@ -1,4 +1,6 @@
 import { roadmapFeatures, milestones, type RoadmapFeature, type Milestone } from "@/data";
+import { SITE } from "@/data/site";
+
 /** Une entrée est "nouvelle" si elle a été ajoutée au backlog il y a moins de 30 jours. */
 export const NEW_WINDOW_DAYS = 30;
 
