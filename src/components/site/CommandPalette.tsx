@@ -65,7 +65,7 @@ export function CommandPalette() {
   const results = useMemo<Result[]>(() => {
     const q = norm(query.trim());
     const all: Result[] = [
-      ...features.map((f) => ({
+      ...roadmapFeatures.map((f) => ({
         id: f.id,
         kind: "Fonctionnalité" as const,
         title: f.title,
