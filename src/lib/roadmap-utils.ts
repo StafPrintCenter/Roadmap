@@ -46,7 +46,7 @@ const fold = (line: string) => {
 export function buildICS(
   items: RoadmapFeature[],
   marks: Milestone[] = [],
-  calendarName = "SPC Roadmap",
+  calendarName = `${SITE.tool}`,
 ): string {
   const stamp = new Date().toISOString().replace(/[-:]/g, "").split(".")[0] + "Z";
   const lines: string[] = [
