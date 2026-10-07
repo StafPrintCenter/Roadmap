@@ -23,7 +23,7 @@ export const Route = createFileRoute("/compare")({
 });
 
 const fmt = (iso: string | null) =>
-  iso ? new Date(iso).toLocaleDateString("fr-FR", { day: "numeric", month: "short", year: "numeric" }) : "—";
+  iso ? new Date(iso).toLocaleDateString("fr-FR", { day: "numeric", month: "short", year: "numeric" }) : "-";
 
 function ComparePage() {
   const [selected, setSelected] = useState<string[]>(SUBDOMAINS.slice(0, 3));
