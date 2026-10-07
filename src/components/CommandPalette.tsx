@@ -118,7 +118,7 @@ export function CommandPalette() {
 
   return (
     <div
-      className="fixed inset-0 z-[100] flex items-start justify-center bg-background/70 px-4 pt-24 backdrop-blur-sm"
+      className="fixed inset-0 z-100 flex items-start justify-center bg-background/70 px-4 pt-24 backdrop-blur-sm"
       role="dialog"
       aria-modal="true"
       aria-label="Recherche globale"
