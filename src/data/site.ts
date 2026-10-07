@@ -50,6 +50,10 @@ export const PAGE_META: Record<string, { title: string; subtitle: string }> = {
     title: "Notes de version",
     subtitle: "Historique des nouveautés, améliorations et correctifs déployés.",
   },
+  "/compare": {
+    title: "Comparatif des plateformes",
+    subtitle: "Avancement, votes et échéances des sous-domaines, côte à côte.",
+  },
   "/submit": {
     title: "Proposer une idée",
     subtitle: "Une suggestion, un bug ? Votre retour entre directement dans le backlog.",
