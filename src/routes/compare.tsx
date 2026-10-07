@@ -70,7 +70,7 @@ function ComparePage() {
         </p>
       ) : (
         <div className="mt-6 overflow-x-auto rounded-2xl border border-border">
-          <table className="w-full min-w-[42rem] border-collapse text-sm">
+          <table className="w-full min-w-2xl border-collapse text-sm">
             <thead>
               <tr className="bg-surface/70">
                 <th className="w-40 px-4 py-3 text-left font-mono text-[10px] uppercase tracking-wider text-muted-foreground">
