@@ -7,6 +7,7 @@ import { milestones } from "@/data/milestone";
 import type { RoadmapFeature, Quarter, Milestone } from "@/data/types";
 import { SUBDOMAINS, QUARTERS } from "@/data/utils";
 import { cn } from "@/lib/utils";
+import { buildICS, downloadICS } from "@/lib/roadmap-utils";
 import { SITE } from "@/data/site";
 
 const PAGE_TITLE = `Calendrier & frise chronologique - ${SITE.tool} | ${SITE.name}`;
