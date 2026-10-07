@@ -139,7 +139,7 @@ function CalendarPage() {
         <button
           type="button"
           onClick={() => goToDate(toISODate(today))}
-          className="rounded-xl bg-secondary px-3 py-2 text-xs font-semibold transition-colors hover:bg-secondary/70"
+          className="rounded-xl bg-secondary px-3 py-2 text-xs font-semibold transition-colors hover:bg-secondary/70 cursor-pointer"
         >
           Aujourd'hui
         </button>
