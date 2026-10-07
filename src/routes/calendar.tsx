@@ -134,7 +134,7 @@ function CalendarPage() {
           type="date"
           value={selectedDate}
           onChange={(e) => goToDate(e.target.value)}
-          className="rounded-xl border border-border bg-background px-3 py-2 font-mono text-xs outline-none focus:border-primary"
+          className="rounded-xl border border-border bg-background px-3 py-2 font-mono text-xs outline-none focus:border-primary cursor-pointer"
         />
         <button
           type="button"
