@@ -8,8 +8,8 @@ import { statsForSubdomain } from "@/lib/roadmap-utils";
 import { cn } from "@/lib/utils";
 import { SITE } from "@/data/site";
 
-const PAGE_TITLE = `Notes de version - ${SITE.tool} | ${SITE.name}`;
-const PAGE_DESC = `Historique complet des versions de l'écosystème ${SITE.name} : nouveautés, améliorations et correctifs par release.`;
+const PAGE_TITLE = `Comparatif des plateformes - ${SITE.tool} | ${SITE.name}`;
+const PAGE_DESC = `Comparez côte à côte l'avancement, les votes et les échéances des plateformes de l'écosystème ${SITE.name}.`;
 
 export const Route = createFileRoute("/compare")({
   head: () => ({
