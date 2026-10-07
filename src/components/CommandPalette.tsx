@@ -159,7 +159,7 @@ export function CommandPalette() {
           </kbd>
         </div>
 
-        <ul className="max-h-[22rem] overflow-y-auto p-2">
+        <ul className="max-h-88 overflow-y-auto p-2">
           {results.map((r, i) => {
             const Icon = ICONS[r.kind];
             return (
