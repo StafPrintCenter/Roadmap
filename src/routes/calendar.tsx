@@ -1,6 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useMemo, useState } from "react";
-import { CalendarDays, ChevronLeft, ChevronRight, CornerDownRight, Flag, PartyPopper, Rocket } from "lucide-react";
+import { CalendarDays, ChevronLeft, ChevronRight, CornerDownRight, Download, Flag, PartyPopper, Rocket } from "lucide-react";
 import { RoadmapShell, StatusBadge, SubdomainTag } from "@/components/site";
 import { roadmapFeatures } from "@/data/features";
 import { milestones } from "@/data/milestone";
