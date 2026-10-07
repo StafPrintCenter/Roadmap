@@ -22,6 +22,7 @@ export interface RoadmapFeature {
   progressPercentage: number;
   targetReleaseDate: string;
   quarter: Quarter;
+  addedAt?: string;
 }
 
 export interface Milestone {
