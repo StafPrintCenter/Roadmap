@@ -1,7 +1,7 @@
 import { useNavigate } from "@tanstack/react-router";
 import { CalendarDays, FileText, Flag, Layers, Search, Sparkles } from "lucide-react";
 import { useEffect, useMemo, useRef, useState } from "react";
-import { changelog, features, milestones } from "@/data/featuresData";
+import { changelog, roadmapFeatures, milestones } from "@/data";
 import { isNewFeature } from "@/lib/roadmap-utils";
 import { cn } from "@/lib/utils";
 
