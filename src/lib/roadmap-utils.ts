@@ -76,7 +76,7 @@ export function buildICS(
       f.id,
       f.targetReleaseDate,
       `🚀 ${f.title}`,
-      `${f.subdomain} - ${f.category}\n${f.description}\nhttps://roadmap.stafprint.com/features/${f.id}`,
+      `${f.subdomain} - ${f.category}\n${f.description}\n${SITE_LINK.roadmapUrl}/features/${f.id}`,
     ),
   );
   marks.forEach((m) => push(m.id, m.date, `📌 ${m.title}`, m.subdomain));
