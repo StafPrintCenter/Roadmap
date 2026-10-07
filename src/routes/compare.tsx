@@ -6,6 +6,10 @@ import { ProgressBar, StatusBadge, SubdomainTag } from "@/components/roadmap/Fea
 import { STATUS_META, STATUS_ORDER, SUBDOMAINS } from "@/data/featuresData";
 import { statsForSubdomain } from "@/lib/roadmap-utils";
 import { cn } from "@/lib/utils";
+import { SITE } from "@/data/site";
+
+const PAGE_TITLE = `Notes de version - ${SITE.tool} | ${SITE.name}`;
+const PAGE_DESC = `Historique complet des versions de l'écosystème ${SITE.name} : nouveautés, améliorations et correctifs par release.`;
 
 export const Route = createFileRoute("/compare")({
   head: () => ({
