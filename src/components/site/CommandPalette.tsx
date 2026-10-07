@@ -83,7 +83,7 @@ export function CommandPalette() {
       ...changelog.map((c) => ({
         id: c.version,
         kind: "Version" as const,
-        title: `${c.version} — ${c.title}`,
+        title: `${c.version} - ${c.title}`,
         hint: new Date(c.date).toLocaleDateString("fr-FR"),
         go: () => navigate({ to: "/changelog" }),
       })),
