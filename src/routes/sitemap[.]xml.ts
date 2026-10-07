@@ -42,6 +42,7 @@ export const Route = createFileRoute("/sitemap.xml")({
           { path: "/features", lastmod: TODAY, changefreq: "weekly", priority: "0.8" },
           { path: "/changelog", lastmod: latestChangelogDate, changefreq: "weekly", priority: "0.7" },
           { path: "/status", lastmod: TODAY, changefreq: "hourly", priority: "0.7" },
+          { path: "/compare", lastmod: TODAY, changefreq: "hourly", priority: "0.7" },
           { path: "/submit", lastmod: TODAY, changefreq: "monthly", priority: "0.7" },
         ];
 
