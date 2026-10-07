@@ -14,18 +14,10 @@ const PAGE_DESC = `Comparez côte à côte l'avancement, les votes et les éché
 export const Route = createFileRoute("/compare")({
   head: () => ({
     meta: [
-      { title: "Comparatif des plateformes — SPC Roadmap" },
-      {
-        name: "description",
-        content:
-          "Comparez côte à côte l'avancement, les votes et les échéances des plateformes de l'écosystème STAF PRINT CENTER.",
-      },
-      { property: "og:title", content: "Comparatif des plateformes — SPC Roadmap" },
-      {
-        property: "og:description",
-        content:
-          "Avancement, backlog, votes et prochaines livraisons comparés par sous-domaine STAF PRINT CENTER.",
-      },
+      { title: PAGE_TITLE },
+      { name: "description", content: PAGE_DESC },
+      { property: "og:title", content: PAGE_TITLE },
+      { property: "og:description", content: PAGE_DESC },
     ],
   }),
   component: ComparePage,
