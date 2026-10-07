@@ -143,6 +143,18 @@ function CalendarPage() {
         >
           Aujourd'hui
         </button>
+        <button
+          type="button"
+          onClick={() =>
+            downloadICS(
+              `spc-roadmap-${subdomain === "all" ? "ecosysteme" : subdomain}.ics`,
+              buildICS(visibleFeatures, visibleMilestones, `SPC Roadmap - ${subdomain === "all" ? "Écosystème" : subdomain}`),
+            )
+          }
+          className="inline-flex items-center gap-1.5 rounded-xl bg-primary px-3 py-2 text-xs font-semibold text-primary-foreground transition-colors hover:bg-primary-deep"
+        >
+          <Download className="size-3.5" /> Exporter (.ics)
+        </button>
         <select
           value=""
           onChange={(e) => {
