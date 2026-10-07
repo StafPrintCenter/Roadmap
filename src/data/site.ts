@@ -29,6 +29,7 @@ export const NAV = [
   { to: "/calendar", label: "Calendrier" },
   { to: "/features", label: "Priorités" },
   { to: "/changelog", label: "Changelog" },
+  { to: "/compare", label: "Comparer" },
   { to: "/status", label: "Statut" },
 ] as const;
 
