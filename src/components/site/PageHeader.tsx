@@ -1,5 +1,6 @@
 import { Link, useRouterState } from "@tanstack/react-router";
-import { Menu, X } from "lucide-react";
+import { Menu, Search, X } from "lucide-react";
+import { openCommandPalette } from "./CommandPalette";
 import { useState } from "react";
 import { ThemeToggle } from "@/components/site/ThemeToggle";
 import { NAV, PAGE_META } from "@/data/site";
