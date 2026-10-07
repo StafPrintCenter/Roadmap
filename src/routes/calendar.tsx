@@ -161,7 +161,7 @@ function CalendarPage() {
             const f = roadmapFeatures.find((x) => x.id === e.target.value);
             if (f) goToDate(f.targetReleaseDate.slice(0, 10));
           }}
-          className="min-w-0 flex-1 rounded-xl border border-border bg-background px-3 py-2 text-xs"
+          className="min-w-0 flex-1 rounded-xl border border-border bg-background px-3 py-2 text-xs cursor-pointer"
         >
           <option value="">Aller à une fonctionnalité…</option>
           {roadmapFeatures.map((f) => (
