@@ -1,7 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useMemo, useState } from "react";
 import { ArrowUpRight, Sparkles } from "lucide-react";
-import { RoadmapShell, Pagination, usePageSlice } from "@/components/site";
+import { RoadmapShell, ProgressBar, StatusBadge, SubdomainTag } from "@/components/site";
 import { ProgressBar, StatusBadge, SubdomainTag } from "@/components/roadmap/FeatureBits";
 import { STATUS_META, STATUS_ORDER, SUBDOMAINS } from "@/data";
 import { statsForSubdomain } from "@/lib/roadmap-utils";
