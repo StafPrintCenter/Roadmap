@@ -52,7 +52,7 @@ export function buildICS(
   const lines: string[] = [
     "BEGIN:VCALENDAR",
     "VERSION:2.0",
-    "PRODID:-//STAF PRINT CENTER//SPC Roadmap//FR",
+    `PRODID:-//${SITE.name}//${SITE.tool}//FR`,
     "CALSCALE:GREGORIAN",
     "METHOD:PUBLISH",
     `X-WR-CALNAME:${escapeICS(calendarName)}`,
