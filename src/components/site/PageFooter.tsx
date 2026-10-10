@@ -35,7 +35,7 @@ export function PageFooter() {
             className="flex flex-wrap items-center justify-center gap-x-3 gap-y-1 text-xs text-muted-foreground"
           >
             <a
-              href={SITE_LINK.docsUrl}
+              href={`${SITE_LINK.docsUrl}/docs/roadmap/index`}
               target="_blank"
               rel="noopener noreferrer"
               className="underline underline-offset-4 transition-colors hover:text-primary"
