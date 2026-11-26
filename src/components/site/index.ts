@@ -1,5 +1,5 @@
-export { PageHeader } from "./PageHeader";
-export { PageFooter } from "./PageFooter";
+export { PageHeader } from "./Header";
+export { PageFooter } from "./Footer";
 export { RoadmapShell } from "./RoadmapShell";
 export { CookieConsent } from "./CookieConsent";
 export { ThemeToggle } from "./ThemeToggle";
