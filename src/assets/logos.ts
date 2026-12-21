@@ -7,5 +7,5 @@ export default {
   mw: `${LOGO}/ROADMAP-MW.png`,
   dc: `${LOGO}/ROADMAP-DC.png`,
   dw: `${LOGO}/ROADMAP-DW.png`,
-  meta: `${HERE}/all/meta/roadmap.avif`,
+  meta: `${HERE}/all/meta/roadmap.webp`,
 };
